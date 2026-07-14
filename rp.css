@@ -1,0 +1,1319 @@
+/* ==========================================================
+                REPORT PAGE CSS
+                PART 1
+                BASIC SETUP + LAYOUT
+========================================================== */
+
+
+/* ==========================================================
+                GOOGLE FONT
+========================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+
+
+/* ==========================================================
+                RESET
+========================================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+
+
+body{
+
+    background:#f5f7fb;
+
+    color:#1f2937;
+
+}
+
+
+
+/* ==========================================================
+                CONTAINER
+========================================================== */
+
+.container{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+
+
+/* ==========================================================
+                SIDEBAR
+========================================================== */
+
+.sidebar{
+
+    width:260px;
+
+    background:#0f172a;
+
+    min-height:100vh;
+
+    padding:25px 20px;
+
+    position:fixed;
+
+    left:0;
+
+    top:0;
+
+}
+
+
+
+/* LOGO */
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    color:white;
+
+    margin-bottom:35px;
+
+}
+
+
+
+.logo-icon{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#2563eb;
+
+    font-size:22px;
+
+}
+
+
+
+.logo h2{
+
+    font-size:24px;
+
+}
+
+
+
+.logo span{
+
+    font-size:12px;
+
+    color:#94a3b8;
+
+}
+
+
+
+
+
+/* ==========================================================
+                NAVIGATION
+========================================================== */
+
+
+.sidebar ul{
+
+    list-style:none;
+
+}
+
+
+
+.sidebar ul li{
+
+    margin-bottom:10px;
+
+}
+
+
+
+.sidebar ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px 15px;
+
+    color:#cbd5e1;
+
+    text-decoration:none;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+
+
+.sidebar ul li a:hover,
+
+.sidebar ul li.active a{
+
+
+    background:#2563eb;
+
+    color:white;
+
+
+}
+
+
+
+.sidebar ul li i{
+
+    width:20px;
+
+}
+
+
+
+/* ==========================================================
+                MAIN CONTENT
+========================================================== */
+
+
+.main-content{
+
+    margin-left:260px;
+
+    width:calc(100% - 260px);
+
+    padding:25px;
+
+}
+
+
+
+/* ==========================================================
+                TOPBAR
+========================================================== */
+
+
+.topbar{
+
+    background:white;
+
+    padding:20px 25px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+
+
+.page-title h1{
+
+    font-size:28px;
+
+}
+
+
+
+.page-title p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+
+
+
+
+.top-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+}
+
+
+
+/* SEARCH */
+
+.search-box{
+
+    background:#f1f5f9;
+
+    padding:12px 15px;
+
+    border-radius:12px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+
+
+.search-box input{
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+}
+
+
+
+/* DATE BOX */
+
+
+.date-box{
+
+    text-align:center;
+
+}
+
+
+
+.date-box h4{
+
+    font-size:16px;
+
+}
+
+
+
+.date-box span{
+
+    font-size:12px;
+
+    color:#64748b;
+
+}
+
+
+
+
+
+/* NOTIFICATION */
+
+
+.notification-btn{
+
+    width:42px;
+
+    height:42px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#eff6ff;
+
+    color:#2563eb;
+
+    cursor:pointer;
+
+}
+
+
+
+/* ADMIN */
+
+
+.admin-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+
+
+.admin-avatar{
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+
+
+
+
+/* ==========================================================
+                SUMMARY CARDS
+========================================================== */
+
+
+.report-summary{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+
+
+.report-card{
+
+    background:white;
+
+    padding:22px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+
+
+.report-icon{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:15px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    font-size:22px;
+
+    color:white;
+
+}
+
+
+
+.report-icon.blue{
+
+    background:#2563eb;
+
+}
+
+
+
+.report-icon.green{
+
+    background:#16a34a;
+
+}
+
+
+
+.report-icon.orange{
+
+    background:#f59e0b;
+
+}
+
+
+
+.report-icon.red{
+
+    background:#dc2626;
+
+}
+
+
+
+.report-card h2{
+
+    font-size:24px;
+
+}
+
+
+
+.report-card p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+/* ==========================================================
+                REPORT PAGE CSS
+                PART 2
+        FILTER PANEL + BUTTONS
+========================================================== */
+
+
+/* ==========================================================
+                FILTER PANEL
+========================================================== */
+
+
+.report-filter-panel{
+
+    background:white;
+
+    margin-top:25px;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+
+
+.filter-header h2{
+
+    font-size:22px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+
+
+.filter-header p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+    margin-top:5px;
+
+}
+
+
+
+.filter-controls{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+
+
+.filter-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+
+
+.filter-box label{
+
+    font-size:14px;
+
+    font-weight:600;
+
+}
+
+
+
+.filter-box input,
+
+.filter-box select{
+
+    padding:12px;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:10px;
+
+    outline:none;
+
+    background:#f8fafc;
+
+}
+
+
+
+.filter-actions{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:25px;
+
+}
+
+
+
+.filter-actions button{
+
+    padding:12px 20px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    color:white;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+}
+
+
+
+#generateReport{
+
+    background:#2563eb;
+
+}
+
+
+
+#exportPDF{
+
+    background:#dc2626;
+
+}
+
+
+
+#exportExcel{
+
+    background:#16a34a;
+
+}
+
+
+
+
+
+
+/* ==========================================================
+                TABLE SECTION
+========================================================== */
+
+
+.report-table-card{
+
+    background:white;
+
+    margin-top:25px;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+
+
+.table-header h2{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:22px;
+
+}
+
+
+
+.table-header p{
+
+    color:#64748b;
+
+    margin-top:5px;
+
+}
+
+
+
+.table-container{
+
+    overflow-x:auto;
+
+    margin-top:20px;
+
+}
+
+
+
+.report-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+.report-table th{
+
+    background:#f1f5f9;
+
+    padding:15px;
+
+    text-align:left;
+
+    font-size:14px;
+
+}
+
+
+
+.report-table td{
+
+    padding:15px;
+
+    border-bottom:1px solid #e2e8f0;
+
+    font-size:14px;
+
+}
+
+
+
+.report-table tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+
+
+
+/* ==========================================================
+                SALARY STATUS
+========================================================== */
+
+
+.salary-paid{
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+}
+
+
+
+.salary-pending{
+
+    background:#fef3c7;
+
+    color:#b45309;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+
+    font-weight:600;
+
+}
+/* ==========================================================
+                REPORT PAGE CSS
+                PART 3
+        ANALYTICS + FOOTER + RESPONSIVE
+========================================================== */
+
+
+/* ==========================================================
+                ANALYTICS
+========================================================== */
+
+.report-analytics{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    margin-top:25px;
+
+}
+
+
+
+.analytics-box{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+
+
+.analytics-header{
+
+    margin-bottom:20px;
+
+}
+
+
+
+.analytics-header h2{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    font-size:22px;
+
+}
+
+
+
+.chart-container{
+
+    width:100%;
+
+    height:320px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#f8fafc;
+
+    border:2px dashed #dbeafe;
+
+    border-radius:14px;
+
+}
+
+
+
+.chart-container canvas{
+
+    width:100% !important;
+
+    height:100% !important;
+
+}
+
+
+
+/* ==========================================================
+                DEPARTMENT PERFORMANCE
+========================================================== */
+
+.department-performance{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+    margin-top:25px;
+
+}
+
+
+
+.performance-card{
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+
+
+.performance-card i{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:14px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:22px;
+
+}
+
+
+
+.performance-card h3{
+
+    font-size:18px;
+
+    margin-bottom:5px;
+
+}
+
+
+
+.performance-card p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+
+
+.performance-card strong{
+
+    color:#16a34a;
+
+    font-size:16px;
+
+}
+
+
+
+/* ==========================================================
+                FOOTER
+========================================================== */
+
+.page-footer{
+
+    margin-top:30px;
+
+    background:white;
+
+    padding:18px 25px;
+
+    border-radius:18px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.05);
+
+}
+
+
+
+.page-footer p,
+
+.page-footer span{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+
+
+/* ==========================================================
+                RESPONSIVE
+========================================================== */
+
+@media(max-width:1200px){
+
+    .report-summary{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .filter-controls{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .report-analytics{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .department-performance{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        display:none;
+
+    }
+
+    .main-content{
+
+        margin-left:0;
+
+        width:100%;
+
+        padding:15px;
+
+    }
+
+    .topbar{
+
+        flex-direction:column;
+
+        gap:20px;
+
+        align-items:flex-start;
+
+    }
+
+    .top-actions{
+
+        width:100%;
+
+        flex-wrap:wrap;
+
+    }
+
+    .search-box{
+
+        width:100%;
+
+    }
+
+    .search-box input{
+
+        width:100%;
+
+    }
+
+    .report-summary{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .filter-controls{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .filter-actions{
+
+        flex-direction:column;
+
+    }
+
+    .filter-actions button{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .page-footer{
+
+        flex-direction:column;
+
+        gap:10px;
+
+        text-align:center;
+
+    }
+
+}
+/* REPORT NOTIFICATION */
+
+.report-toast{
+
+position:fixed;
+
+top:30px;
+
+right:30px;
+
+background:#2563eb;
+
+color:white;
+
+padding:15px 25px;
+
+border-radius:12px;
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:15px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+transform:translateX(400px);
+
+opacity:0;
+
+transition:.4s;
+
+z-index:9999;
+
+}
+
+
+.report-toast.show{
+
+transform:translateX(0);
+
+opacity:1;
+
+}
+
+
+.report-toast i{
+
+font-size:20px;
+
+}
+/* ==========================================================
+                PRINT DESIGN
+========================================================== */
+
+
+@media print{
+
+
+.sidebar,
+.topbar,
+.filter-actions,
+.page-footer{
+
+    display:none !important;
+
+}
+
+
+
+.main-content{
+
+    margin:0;
+    width:100%;
+
+}
+
+
+
+.report-table-card{
+
+    box-shadow:none;
+
+}
+
+
+
+body{
+
+    background:white;
+
+}
+
+
+}
+/* ==========================================================
+            PRINT BUTTON STYLE
+========================================================== */
+
+
+#printReport{
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 25px;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+#printReport i{
+
+    color:white;
+
+    font-size:18px;
+
+}
+
+
+
+#printReport:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 20px rgba(37,99,235,.25);
+
+}

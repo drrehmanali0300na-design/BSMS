@@ -1,0 +1,1333 @@
+/* ==========================================================
+                        RESET
+========================================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* ==========================================================
+                        BODY
+========================================================== */
+
+body{
+
+    font-family:"Segoe UI",Tahoma,sans-serif;
+
+    background:#eef2f7;
+
+    color:#1e293b;
+
+}
+
+/* ==========================================================
+                    SALARY LAYOUT
+========================================================== */
+
+.sp-container{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+/* ==========================================================
+                    SIDEBAR
+========================================================== */
+
+.sp-sidebar{
+
+    width:260px;
+
+    background:#1e293b;
+
+    color:#ffffff;
+
+    padding:25px 18px;
+
+}
+
+/* ==========================================================
+                    LOGO
+========================================================== */
+
+.sp-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding-bottom:25px;
+
+    margin-bottom:25px;
+
+    border-bottom:1px solid rgba(255,255,255,.10);
+
+}
+
+.sp-logo i{
+
+    width:50px;
+
+    height:50px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#2563eb;
+
+    border-radius:12px;
+
+    font-size:20px;
+
+}
+
+.sp-logo h2{
+
+    font-size:22px;
+
+    margin-bottom:4px;
+
+}
+
+.sp-logo p{
+
+    font-size:13px;
+
+    color:#cbd5e1;
+
+}
+
+/* ==========================================================
+                    MENU
+========================================================== */
+
+.sp-menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:6px;
+
+}
+
+.sp-menu-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    text-decoration:none;
+
+    color:#e2e8f0;
+
+    padding:14px 16px;
+
+    border-radius:10px;
+
+    transition:background .2s;
+
+}
+
+.sp-menu-item i{
+
+    width:20px;
+
+    text-align:center;
+
+}
+
+.sp-menu-item:hover{
+
+    background:#334155;
+
+}
+
+.sp-active{
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}
+
+/* ==========================================================
+                    MAIN
+========================================================== */
+
+.sp-main{
+
+    flex:1;
+
+    padding:30px;
+
+}
+/* ==========================================================
+                    SALARY HEADER
+========================================================== */
+
+.sp-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.sp-header-left h1{
+
+    font-size:30px;
+
+    color:#1e293b;
+
+    margin-bottom:5px;
+
+}
+
+.sp-header-left p{
+
+    font-size:14px;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+                    SEARCH BOX
+========================================================== */
+
+.sp-header-center{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.sp-search-box{
+
+    width:100%;
+
+    max-width:420px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    padding:12px 15px;
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:10px;
+
+}
+
+.sp-search-box:focus-within{
+
+    border-color:#2563eb;
+
+}
+
+.sp-search-box i{
+
+    color:#64748b;
+
+}
+
+.sp-search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    color:#1e293b;
+
+    font-size:15px;
+
+}
+
+.sp-search-box input::placeholder{
+
+    color:#94a3b8;
+
+}
+
+/* ==========================================================
+                    HEADER RIGHT
+========================================================== */
+
+.sp-header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/* ==========================================================
+                    DATE & TIME
+========================================================== */
+
+.sp-date-time{
+
+    text-align:right;
+
+}
+
+.sp-date-time span{
+
+    display:block;
+
+    font-size:13px;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+                    NOTIFICATION
+========================================================== */
+
+.sp-notification{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    color:#1e293b;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+.sp-notification:hover{
+
+    background:#f8fafc;
+
+}
+
+/* ==========================================================
+                    PROFILE
+========================================================== */
+
+.sp-profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:10px;
+
+    padding:8px 15px;
+
+}
+
+.sp-profile i{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+    font-size:16px;
+
+}
+
+.sp-profile h4{
+
+    font-size:15px;
+
+    color:#1e293b;
+
+}
+
+.sp-profile p{
+
+    font-size:12px;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+                    SALARY CARDS
+========================================================== */
+
+.sp-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.sp-card{
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:12px;
+
+    padding:22px;
+
+    transition:.2s;
+
+}
+
+.sp-card:hover{
+
+    border-color:#2563eb;
+
+}
+
+.sp-card i{
+
+    font-size:24px;
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+.sp-card h3{
+
+    font-size:14px;
+
+    color:#64748b;
+
+    margin-bottom:8px;
+
+    font-weight:500;
+
+}
+
+.sp-card h2{
+
+    font-size:28px;
+
+    color:#1e293b;
+
+    font-weight:700;
+
+}
+/* ==========================================================
+                    CONTENT SECTION
+========================================================== */
+
+.sp-content{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================================================
+                    PANEL
+========================================================== */
+
+.sp-panel{
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:12px;
+
+    padding:22px;
+
+    transition:.25s;
+
+}
+
+.sp-panel:hover{
+
+    box-shadow:0 8px 18px rgba(0,0,0,.05);
+
+}
+
+/* ==========================================================
+                    PANEL HEADER
+========================================================== */
+
+.sp-panel-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+    gap:15px;
+
+}
+
+.sp-panel-header h2{
+
+    font-size:20px;
+
+    color:#1e293b;
+
+}
+
+/* ==========================================================
+                    FILTER
+========================================================== */
+
+.sp-filter{
+
+    display:flex;
+
+    gap:10px;
+
+}
+
+.sp-filter select{
+
+    padding:10px 14px;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:8px;
+
+    background:#ffffff;
+
+    color:#1e293b;
+
+    outline:none;
+
+    cursor:pointer;
+
+}
+
+.sp-filter select:focus{
+
+    border-color:#2563eb;
+
+}
+
+/* ==========================================================
+                    TABLE
+========================================================== */
+
+.sp-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.sp-table thead{
+
+    background:#f8fafc;
+
+}
+
+.sp-table th{
+
+    padding:14px;
+
+    text-align:left;
+
+    font-size:14px;
+
+    color:#475569;
+
+    border-bottom:1px solid #e2e8f0;
+
+}
+
+.sp-table td{
+
+    padding:14px;
+
+    font-size:14px;
+
+    color:#334155;
+
+    border-bottom:1px solid #edf2f7;
+
+}
+
+.sp-table tbody tr{
+
+    transition:background .2s;
+
+}
+
+.sp-table tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+/* ==========================================================
+                    STATUS
+========================================================== */
+
+.sp-status{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.sp-paid{
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+}
+
+.sp-pending{
+
+    background:#fef3c7;
+
+    color:#b45309;
+
+}
+
+.sp-cancel{
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+}
+
+/* ==========================================================
+                    BUTTONS
+========================================================== */
+
+.sp-btn-view,
+.sp-btn-pay{
+
+    border:none;
+
+    padding:8px 16px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:13px;
+
+    transition:.2s;
+
+}
+
+.sp-btn-view{
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}
+
+.sp-btn-view:hover{
+
+    background:#1d4ed8;
+
+}
+
+.sp-btn-pay{
+
+    background:#16a34a;
+
+    color:#ffffff;
+
+}
+
+.sp-btn-pay:hover{
+
+    background:#15803d;
+
+}
+
+/* ==========================================================
+                    PAYROLL OVERVIEW
+========================================================== */
+
+.sp-overview{
+
+    display:grid;
+
+    gap:15px;
+
+}
+
+.sp-overview-card{
+
+    background:#f8fafc;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:10px;
+
+    padding:18px;
+
+    transition:.2s;
+
+}
+
+.sp-overview-card:hover{
+
+    border-color:#2563eb;
+
+}
+
+.sp-overview-card i{
+
+    font-size:22px;
+
+    color:#2563eb;
+
+    margin-bottom:12px;
+
+}
+
+.sp-overview-card h3{
+
+    font-size:14px;
+
+    color:#64748b;
+
+    margin-bottom:8px;
+
+}
+
+.sp-overview-card h2{
+
+    font-size:24px;
+
+    color:#1e293b;
+
+}
+/* ==========================================================
+                    BOTTOM SECTION
+========================================================== */
+
+.sp-bottom{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================================================
+                    CHART
+========================================================== */
+
+.sp-chart{
+
+    height:260px;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:space-between;
+
+    gap:12px;
+
+    margin-top:20px;
+
+}
+
+.sp-chart-bar{
+
+    flex:1;
+
+    background:#2563eb;
+
+    border-radius:6px 6px 0 0;
+
+    position:relative;
+
+    transition:.25s;
+
+}
+
+.sp-chart-bar:hover{
+
+    opacity:.85;
+
+}
+
+.sp-chart-bar span{
+
+    position:absolute;
+
+    bottom:-28px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:13px;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+                RECENT SALARY ACTIVITY
+========================================================== */
+
+.sp-notification-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.sp-notification-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px;
+
+    background:#f8fafc;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:10px;
+
+    transition:.25s;
+
+}
+
+.sp-notification-item:hover{
+
+    border-color:#2563eb;
+
+    background:#ffffff;
+
+    transform:translateX(4px);
+
+}
+
+.sp-notification-item i{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+    border-radius:50%;
+
+    font-size:15px;
+
+}
+
+.sp-notification-item p{
+
+    font-size:14px;
+
+    color:#334155;
+
+    line-height:1.5;
+
+}
+
+/* ==========================================================
+                    FOOTER
+========================================================== */
+
+.sp-footer{
+
+    margin-top:30px;
+
+    padding:20px;
+
+    text-align:center;
+
+    border-top:1px solid #dbe3ec;
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+/* ==========================================================
+                    SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#eef2f7;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#94a3b8;
+
+    border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+    background:#64748b;
+
+}
+
+/* ==========================================================
+                SCROLL ANIMATION SUPPORT
+========================================================== */
+
+.sp-card,
+.sp-panel,
+.sp-overview-card,
+.sp-footer{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+.sp-show{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ==========================================================
+                    RESPONSIVE
+========================================================== */
+
+@media(max-width:1200px){
+
+    .sp-cards{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .sp-container{
+
+        flex-direction:column;
+
+    }
+
+    .sp-sidebar{
+
+        width:100%;
+
+    }
+
+    .sp-content{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .sp-bottom{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .sp-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .sp-header-center{
+
+        width:100%;
+
+    }
+
+    .sp-search-box{
+
+        max-width:100%;
+
+    }
+
+    .sp-header-right{
+
+        width:100%;
+
+        justify-content:space-between;
+
+        flex-wrap:wrap;
+
+    }
+
+    .sp-cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .sp-table{
+
+        display:block;
+
+        overflow-x:auto;
+
+        white-space:nowrap;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .sp-main{
+
+        padding:18px;
+
+    }
+
+    .sp-profile{
+
+        width:100%;
+
+    }
+
+}
+/* ==========================================================
+                ACTIVE TABLE ROW
+========================================================== */
+
+.sp-row-active{
+
+    background:#e8f1ff !important;
+
+}
+/* ==========================================================
+                    SALARY DETAILS MODAL
+========================================================== */
+
+.sp-modal-overlay{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(15,23,42,.45);
+
+    display:none;
+
+    align-items:center;
+
+    justify-content:center;
+
+    z-index:9999;
+
+}
+
+.sp-modal{
+
+    width:500px;
+
+    max-width:90%;
+
+    background:#ffffff;
+
+    border-radius:14px;
+
+    overflow:hidden;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+    animation:spModal .25s ease;
+
+}
+
+/* ==========================================================
+                    MODAL HEADER
+========================================================== */
+
+.sp-modal-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 24px;
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}
+
+.sp-modal-header h2{
+
+    font-size:22px;
+
+    font-weight:600;
+
+}
+
+.sp-modal-header button{
+
+    width:38px;
+
+    height:38px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:rgba(255,255,255,.18);
+
+    color:#ffffff;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+}
+
+/* ==========================================================
+                    MODAL BODY
+========================================================== */
+
+.sp-modal-body{
+
+    padding:25px;
+
+}
+
+.sp-modal-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:14px 0;
+
+    border-bottom:1px solid #e5e7eb;
+
+}
+
+.sp-modal-row:last-child{
+
+    border-bottom:none;
+
+}
+
+.sp-modal-row span{
+
+    color:#64748b;
+
+    font-size:15px;
+
+}
+
+.sp-modal-row strong{
+
+    color:#1e293b;
+
+    font-size:15px;
+
+}
+
+/* ==========================================================
+                    MODAL FOOTER
+========================================================== */
+
+.sp-modal-footer{
+
+    padding:20px;
+
+    text-align:right;
+
+    border-top:1px solid #e5e7eb;
+
+}
+
+.sp-modal-footer button{
+
+    padding:10px 24px;
+
+    border:none;
+
+    border-radius:8px;
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+.sp-modal-footer button:hover{
+
+    background:#1d4ed8;
+
+}
+
+/* ==========================================================
+                    OPEN MODAL
+========================================================== */
+
+.sp-modal-overlay.sp-open{
+
+    display:flex;
+
+}
+
+/* ==========================================================
+                    ANIMATION
+========================================================== */
+
+@keyframes spModal{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(-20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}

@@ -1,0 +1,2951 @@
+/* =========================
+   LAYOUT FIX
+========================= */
+
+.container{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+.sidebar{
+
+    width:250px;
+
+    background:#111827;
+
+    color:#fff;
+
+    padding:25px 18px;
+
+    flex-shrink:0;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:35px;
+
+}
+
+.logo h2{
+
+    color:#fff;
+
+}
+
+.logo span{
+
+    color:#cbd5e1;
+
+    font-size:14px;
+
+}
+
+.logo-icon{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:14px;
+
+    background:#2563eb;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#fff;
+
+    font-size:24px;
+
+}
+
+.sidebar nav ul{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.sidebar nav ul li{
+
+    margin-bottom:10px;
+
+}
+
+.sidebar nav ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:14px 16px;
+
+    text-decoration:none;
+
+    color:#e5e7eb;
+
+    border-radius:12px;
+
+    transition:.3s;
+
+}
+
+.sidebar nav ul li a:hover{
+
+    background:#2563eb;
+
+    color:#fff;
+
+}
+
+.sidebar nav ul li.active a{
+
+    background:#2563eb;
+
+    color:#fff;
+
+}
+
+.main-content{
+
+    flex:1;
+
+    background:#f5f7fb;
+
+    padding:30px;
+
+}
+/* ==========================================================
+                        RESET
+========================================================== */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+
+/* ==========================================================
+                        BODY
+========================================================== */
+
+
+body{
+
+    font-family:"Segoe UI",Tahoma,sans-serif;
+
+    background:#eef2f7;
+
+    color:#1f2937;
+
+}
+
+
+
+/* ==========================================================
+                    MAIN LAYOUT
+========================================================== */
+
+
+.ep-container{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+
+
+
+/* ==========================================================
+                    SIDEBAR
+========================================================== */
+
+
+.ep-sidebar{
+
+
+    width:260px;
+
+    background:#1e293b;
+
+    color:white;
+
+    padding:25px 18px;
+
+
+}
+
+
+
+
+
+
+/* ==========================================================
+                    LOGO
+========================================================== */
+
+
+.ep-logo{
+
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding-bottom:25px;
+
+    margin-bottom:25px;
+
+    border-bottom:1px solid rgba(255,255,255,.1);
+
+
+}
+
+
+
+
+.ep-logo i{
+
+
+    width:50px;
+
+    height:50px;
+
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+
+    border-radius:12px;
+
+
+    background:#2563eb;
+
+
+    font-size:22px;
+
+
+}
+
+
+
+
+.ep-logo h2{
+
+
+    font-size:22px;
+
+    margin-bottom:4px;
+
+
+}
+
+
+
+.ep-logo p{
+
+
+    font-size:13px;
+
+    color:#cbd5e1;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    MENU
+========================================================== */
+
+
+.ep-menu{
+
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+
+}
+
+
+
+
+
+.ep-menu a{
+
+
+    display:flex;
+
+    align-items:center;
+
+
+    gap:14px;
+
+
+    padding:14px 16px;
+
+
+    border-radius:10px;
+
+
+    text-decoration:none;
+
+
+    color:#e2e8f0;
+
+
+    transition:.25s;
+
+
+}
+
+
+
+
+
+.ep-menu a i{
+
+
+    width:20px;
+
+    text-align:center;
+
+
+}
+
+
+
+
+.ep-menu a:hover{
+
+
+    background:#334155;
+
+
+    padding-left:22px;
+
+
+}
+
+
+
+
+.ep-menu .ep-active{
+
+
+    background:#2563eb;
+
+    color:white;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    MAIN SECTION
+========================================================== */
+
+
+.ep-main{
+
+
+    flex:1;
+
+
+    padding:30px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    HEADER
+========================================================== */
+
+
+.ep-header{
+
+
+    display:flex;
+
+
+    justify-content:space-between;
+
+
+    align-items:center;
+
+
+    gap:20px;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+.ep-header-left h1{
+
+
+    font-size:30px;
+
+
+    color:#1e293b;
+
+
+    margin-bottom:6px;
+
+
+}
+
+
+
+
+
+.ep-header-left p{
+
+
+    color:#64748b;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    HEADER RIGHT
+========================================================== */
+
+
+.ep-header-right{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:15px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    SEARCH BOX
+========================================================== */
+
+
+.ep-search-box{
+
+
+    width:320px;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:12px;
+
+
+    background:white;
+
+
+    border:1px solid #dbe3ec;
+
+
+    border-radius:10px;
+
+
+    padding:12px 15px;
+
+
+    transition:.25s;
+
+
+}
+
+
+
+
+
+.ep-search-box:focus-within{
+
+
+    border-color:#2563eb;
+
+
+    box-shadow:0 0 0 3px rgba(37,99,235,.12);
+
+
+}
+
+
+
+
+
+.ep-search-box i{
+
+
+    color:#64748b;
+
+
+}
+
+
+
+
+
+.ep-search-box input{
+
+
+    width:100%;
+
+
+    border:none;
+
+
+    outline:none;
+
+
+    font-size:14px;
+
+
+    background:transparent;
+
+
+}
+
+
+
+
+
+/* ==========================================================
+                    BELL BUTTON
+========================================================== */
+
+
+.ep-bell{
+
+
+    width:45px;
+
+
+    height:45px;
+
+
+    border:none;
+
+
+    border-radius:10px;
+
+
+    background:white;
+
+
+    border:1px solid #dbe3ec;
+
+
+    cursor:pointer;
+
+
+    color:#1e293b;
+
+
+    transition:.25s;
+
+
+}
+
+
+
+
+
+.ep-bell:hover{
+
+
+    background:#f8fafc;
+
+
+    transform:translateY(-2px);
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    PROFILE
+========================================================== */
+
+
+.ep-profile{
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:12px;
+
+
+    background:white;
+
+
+    padding:8px 15px;
+
+
+    border-radius:10px;
+
+
+    border:1px solid #dbe3ec;
+
+
+}
+
+
+
+
+
+.ep-profile i{
+
+
+    width:42px;
+
+
+    height:42px;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    background:#2563eb;
+
+
+    color:white;
+
+
+    border-radius:50%;
+
+
+}
+
+
+
+
+
+.ep-profile h4{
+
+
+    font-size:15px;
+
+
+    color:#1e293b;
+
+
+}
+
+
+
+
+
+.ep-profile p{
+
+
+    font-size:12px;
+
+
+    color:#64748b;
+
+
+}
+/* ==========================================================
+                EMPLOYEE STATISTICS CARDS
+========================================================== */
+
+
+.ep-cards{
+
+
+    display:grid;
+
+
+    grid-template-columns:repeat(4,1fr);
+
+
+    gap:20px;
+
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+.ep-card{
+
+
+    background:#ffffff;
+
+
+    border:1px solid #dbe3ec;
+
+
+    border-radius:12px;
+
+
+    padding:22px;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:18px;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+
+.ep-card:hover{
+
+
+    transform:translateY(-5px);
+
+
+    box-shadow:0 10px 22px rgba(0,0,0,.08);
+
+
+}
+
+
+
+
+
+
+.ep-card-icon{
+
+
+    width:55px;
+
+
+    height:55px;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    background:#eff6ff;
+
+
+    border-radius:12px;
+
+
+}
+
+
+
+
+
+.ep-card-icon i{
+
+
+    font-size:24px;
+
+
+    color:#2563eb;
+
+
+}
+
+
+
+
+
+.ep-card h3{
+
+
+    font-size:14px;
+
+
+    font-weight:500;
+
+
+    color:#64748b;
+
+
+    margin-bottom:8px;
+
+
+}
+
+
+
+
+
+.ep-card h2{
+
+
+    font-size:28px;
+
+
+    color:#1e293b;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                EMPLOYEE TOOLBAR
+========================================================== */
+
+
+.ep-toolbar{
+
+
+    background:white;
+
+
+    border:1px solid #dbe3ec;
+
+
+    border-radius:12px;
+
+
+    padding:18px;
+
+
+    display:flex;
+
+
+    justify-content:space-between;
+
+
+    align-items:center;
+
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+
+
+.ep-toolbar-left{
+
+
+    display:flex;
+
+
+    gap:12px;
+
+
+}
+
+
+
+
+
+.ep-toolbar-right{
+
+
+    display:flex;
+
+
+    gap:12px;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    BUTTONS
+========================================================== */
+
+
+.ep-add-btn{
+
+
+    background:#2563eb;
+
+
+    color:white;
+
+
+    border:none;
+
+
+    padding:12px 18px;
+
+
+    border-radius:10px;
+
+
+    cursor:pointer;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:8px;
+
+
+    font-size:14px;
+
+
+    transition:.25s;
+
+
+}
+
+
+
+
+
+.ep-add-btn:hover{
+
+
+    background:#1d4ed8;
+
+
+    transform:translateY(-2px);
+
+
+}
+
+
+
+
+
+
+.ep-action-btn{
+
+
+    background:#f8fafc;
+
+
+    color:#334155;
+
+
+    border:1px solid #dbe3ec;
+
+
+    padding:12px 16px;
+
+
+    border-radius:10px;
+
+
+    cursor:pointer;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:8px;
+
+
+    transition:.25s;
+
+
+}
+
+
+
+
+
+.ep-action-btn:hover{
+
+
+    background:#ffffff;
+
+
+    border-color:#2563eb;
+
+
+    color:#2563eb;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    FILTER
+========================================================== */
+
+
+.ep-filter{
+
+
+    padding:11px 15px;
+
+
+    border-radius:10px;
+
+
+    border:1px solid #dbe3ec;
+
+
+    background:#ffffff;
+
+
+    outline:none;
+
+
+    cursor:pointer;
+
+
+    color:#334155;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+
+
+.ep-filter:focus{
+
+
+    border-color:#2563eb;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                TABLE PANEL
+========================================================== */
+
+
+.ep-table-panel{
+
+
+    background:white;
+
+
+    border:1px solid #dbe3ec;
+
+
+    border-radius:12px;
+
+
+    padding:22px;
+
+
+}
+
+
+
+
+
+
+
+.ep-panel-header{
+
+
+    display:flex;
+
+
+    justify-content:space-between;
+
+
+    align-items:center;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+
+
+.ep-panel-header h2{
+
+
+    font-size:21px;
+
+
+    color:#1e293b;
+
+
+}
+
+
+
+
+
+.ep-panel-header p{
+
+
+    color:#64748b;
+
+
+    font-size:13px;
+
+
+    margin-top:5px;
+
+
+}
+
+
+
+
+
+.ep-total{
+
+
+    background:#eff6ff;
+
+
+    color:#2563eb;
+
+
+    padding:10px 16px;
+
+
+    border-radius:20px;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+
+
+.ep-total span{
+
+
+    font-size:18px;
+
+
+}
+
+
+
+
+
+
+
+/* ==========================================================
+                TABLE WRAPPER
+========================================================== */
+
+
+.ep-table-wrapper{
+
+
+    overflow-x:auto;
+
+
+}
+
+
+
+
+
+
+
+.ep-table{
+
+
+    width:100%;
+
+
+    border-collapse:collapse;
+
+
+}
+
+
+
+
+
+.ep-table thead{
+
+
+    background:#f8fafc;
+
+
+}
+
+
+
+
+
+.ep-table th{
+
+
+    padding:15px;
+
+
+    text-align:left;
+
+
+    font-size:14px;
+
+
+    color:#475569;
+
+
+    border-bottom:1px solid #e2e8f0;
+
+
+}
+
+
+
+
+
+.ep-table td{
+
+
+    padding:15px;
+
+
+    font-size:14px;
+
+
+    color:#334155;
+
+
+    border-bottom:1px solid #edf2f7;
+
+
+}
+
+
+
+
+
+.ep-table tbody tr{
+
+
+    transition:.25s;
+
+
+}
+
+
+
+
+
+.ep-table tbody tr:hover{
+
+
+    background:#f8fafc;
+
+
+    transform:translateX(5px);
+
+
+}
+/* ==========================================================
+                EMPLOYEE AVATAR
+========================================================== */
+
+
+.emp-avatar{
+
+
+    width:42px;
+
+
+    height:42px;
+
+
+    border-radius:50%;
+
+
+    background:#2563eb;
+
+
+    color:white;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+}
+
+
+
+
+
+.emp-avatar i{
+
+
+    font-size:16px;
+
+
+}
+
+
+
+
+
+
+
+
+/* ==========================================================
+                EMPLOYEE NAME
+========================================================== */
+
+
+.employee-name h4{
+
+
+    color:#1e293b;
+
+
+    font-size:15px;
+
+
+    margin-bottom:4px;
+
+
+}
+
+
+
+
+
+.employee-name p{
+
+
+    color:#64748b;
+
+
+    font-size:12px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    STATUS BADGES
+========================================================== */
+
+
+.status{
+
+
+    display:inline-block;
+
+
+    padding:6px 14px;
+
+
+    border-radius:20px;
+
+
+    font-size:13px;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+
+
+.status.active{
+
+
+    background:#dcfce7;
+
+
+    color:#15803d;
+
+
+}
+
+
+
+
+
+.status.leave{
+
+
+    background:#fef3c7;
+
+
+    color:#b45309;
+
+
+}
+
+
+
+
+
+.status.inactive{
+
+
+    background:#fee2e2;
+
+
+    color:#dc2626;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                TABLE ACTION BUTTONS
+========================================================== */
+
+
+.table-actions{
+
+
+    display:flex;
+
+
+    gap:8px;
+
+
+}
+
+
+
+
+
+.table-actions button{
+
+
+    width:35px;
+
+
+    height:35px;
+
+
+    border:none;
+
+
+    border-radius:8px;
+
+
+    cursor:pointer;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    transition:.25s;
+
+
+}
+
+
+
+
+
+
+.view-btn{
+
+
+    background:#dbeafe;
+
+
+    color:#2563eb;
+
+
+}
+
+
+
+
+
+.edit-btn{
+
+
+    background:#fef3c7;
+
+
+    color:#d97706;
+
+
+}
+
+
+
+
+
+.delete-btn{
+
+
+    background:#fee2e2;
+
+
+    color:#dc2626;
+
+
+}
+
+
+
+
+
+.table-actions button:hover{
+
+
+    transform:translateY(-3px);
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    MODAL OVERLAY
+========================================================== */
+
+
+.ep-modal{
+
+
+    position:fixed;
+
+
+    top:0;
+
+
+    left:0;
+
+
+    width:100%;
+
+
+    height:100%;
+
+
+    background:rgba(15,23,42,.55);
+
+
+    display:none;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    z-index:1000;
+
+
+}
+
+
+
+
+
+
+
+.ep-modal.active{
+
+
+    display:flex;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    MODAL BOX
+========================================================== */
+
+
+.ep-modal-box{
+
+
+    width:550px;
+
+
+    background:white;
+
+
+    border-radius:15px;
+
+
+    padding:25px;
+
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+
+
+    animation:modalShow .3s ease;
+
+
+}
+
+
+
+
+
+@keyframes modalShow{
+
+
+    from{
+
+
+        opacity:0;
+
+
+        transform:translateY(-30px);
+
+
+    }
+
+
+
+    to{
+
+
+        opacity:1;
+
+
+        transform:translateY(0);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    MODAL HEADER
+========================================================== */
+
+
+.ep-modal-header{
+
+
+    display:flex;
+
+
+    justify-content:space-between;
+
+
+    align-items:center;
+
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+
+
+.ep-modal-header h2{
+
+
+    font-size:22px;
+
+
+    color:#1e293b;
+
+
+}
+
+
+
+
+
+.close-modal{
+
+
+    width:35px;
+
+
+    height:35px;
+
+
+    border:none;
+
+
+    border-radius:50%;
+
+
+    background:#fee2e2;
+
+
+    color:#dc2626;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    FORM
+========================================================== */
+
+
+.ep-form{
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:15px;
+
+
+}
+
+
+
+
+
+.form-row{
+
+
+    display:grid;
+
+
+    grid-template-columns:1fr 1fr;
+
+
+    gap:15px;
+
+
+}
+
+
+
+
+
+.form-group{
+
+
+    display:flex;
+
+
+    flex-direction:column;
+
+
+    gap:7px;
+
+
+}
+
+
+
+
+
+.form-group label{
+
+
+    font-size:13px;
+
+
+    color:#475569;
+
+
+    font-weight:600;
+
+
+}
+
+
+
+
+
+.form-group input,
+.form-group select{
+
+
+    padding:12px;
+
+
+    border:1px solid #dbe3ec;
+
+
+    border-radius:10px;
+
+
+    outline:none;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+.form-group input:focus,
+.form-group select:focus{
+
+
+    border-color:#2563eb;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                MODAL BUTTONS
+========================================================== */
+
+
+.modal-buttons{
+
+
+    display:flex;
+
+
+    justify-content:flex-end;
+
+
+    gap:12px;
+
+
+    margin-top:20px;
+
+
+}
+
+
+
+
+
+.save-btn{
+
+
+    background:#2563eb;
+
+
+    color:white;
+
+
+    border:none;
+
+
+    padding:12px 20px;
+
+
+    border-radius:10px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+.cancel-btn{
+
+
+    background:#f1f5f9;
+
+
+    color:#334155;
+
+
+    border:none;
+
+
+    padding:12px 20px;
+
+
+    border-radius:10px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                DELETE MODAL
+========================================================== */
+
+
+.delete-box{
+
+
+    width:420px;
+
+
+    text-align:center;
+
+
+}
+
+
+
+
+
+.delete-box > i{
+
+
+    font-size:45px;
+
+
+    color:#f59e0b;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+
+
+.delete-box h2{
+
+
+    color:#1e293b;
+
+
+    margin-bottom:10px;
+
+
+}
+
+
+
+
+
+.delete-box p{
+
+
+    color:#64748b;
+
+
+}
+
+
+
+
+
+.delete-confirm-btn{
+
+
+    background:#dc2626;
+
+
+    color:white;
+
+
+    border:none;
+
+
+    padding:12px 22px;
+
+
+    border-radius:10px;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                LOADING OVERLAY
+========================================================== */
+
+
+.ep-loading{
+
+
+    position:fixed;
+
+
+    inset:0;
+
+
+    background:rgba(255,255,255,.7);
+
+
+    display:none;
+
+
+    align-items:center;
+
+
+    justify-content:center;
+
+
+    z-index:2000;
+
+
+}
+
+
+
+
+
+.loader{
+
+
+    text-align:center;
+
+
+}
+
+
+
+
+
+.loader i{
+
+
+    font-size:45px;
+
+
+    color:#2563eb;
+
+
+    animation:spin 1s linear infinite;
+
+
+}
+
+
+
+
+
+.loader p{
+
+
+    margin-top:10px;
+
+
+    color:#334155;
+
+
+}
+
+
+
+
+
+
+
+@keyframes spin{
+
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+
+}
+/* ==========================================================
+                    PAGINATION
+========================================================== */
+
+
+.ep-pagination-section{
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    margin:25px 0;
+
+
+}
+
+
+
+
+
+.ep-pagination{
+
+
+    display:flex;
+
+
+    gap:8px;
+
+
+}
+
+
+
+
+
+.page-btn{
+
+
+    width:38px;
+
+
+    height:38px;
+
+
+    border:none;
+
+
+    border-radius:8px;
+
+
+    background:#ffffff;
+
+
+    border:1px solid #dbe3ec;
+
+
+    cursor:pointer;
+
+
+    color:#334155;
+
+
+    transition:.25s;
+
+
+}
+
+
+
+
+
+.page-btn:hover{
+
+
+    background:#eff6ff;
+
+
+    color:#2563eb;
+
+
+}
+
+
+
+
+
+.page-btn.active{
+
+
+    background:#2563eb;
+
+
+    color:white;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    EMPTY STATE
+========================================================== */
+
+
+.ep-empty-state{
+
+
+    display:none;
+
+
+    text-align:center;
+
+
+    background:white;
+
+
+    border:1px solid #dbe3ec;
+
+
+    border-radius:12px;
+
+
+    padding:40px;
+
+
+    margin-top:20px;
+
+
+}
+
+
+
+
+
+.ep-empty-state i{
+
+
+    font-size:55px;
+
+
+    color:#94a3b8;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+
+
+.ep-empty-state h2{
+
+
+    color:#1e293b;
+
+
+    margin-bottom:8px;
+
+
+}
+
+
+
+
+
+.ep-empty-state p{
+
+
+    color:#64748b;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    SUMMARY SECTION
+========================================================== */
+
+
+.ep-summary{
+
+
+    display:grid;
+
+
+    grid-template-columns:repeat(3,1fr);
+
+
+    gap:20px;
+
+
+    margin:25px 0;
+
+
+}
+
+
+
+
+
+.summary-box{
+
+
+    background:white;
+
+
+    border:1px solid #dbe3ec;
+
+
+    border-radius:12px;
+
+
+    padding:20px;
+
+
+    display:flex;
+
+
+    align-items:center;
+
+
+    gap:15px;
+
+
+    transition:.25s;
+
+
+}
+
+
+
+
+
+.summary-box:hover{
+
+
+    transform:translateY(-4px);
+
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+
+}
+
+
+
+
+
+.summary-box i{
+
+
+    width:50px;
+
+
+    height:50px;
+
+
+    display:flex;
+
+
+    justify-content:center;
+
+
+    align-items:center;
+
+
+    background:#eff6ff;
+
+
+    color:#2563eb;
+
+
+    border-radius:12px;
+
+
+    font-size:22px;
+
+
+}
+
+
+
+
+
+.summary-box h3{
+
+
+    font-size:14px;
+
+
+    color:#64748b;
+
+
+    margin-bottom:5px;
+
+
+}
+
+
+
+
+
+.summary-box p{
+
+
+    font-size:17px;
+
+
+    font-weight:700;
+
+
+    color:#1e293b;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    FOOTER
+========================================================== */
+
+
+.ep-footer{
+
+
+    text-align:center;
+
+
+    padding:20px;
+
+
+    margin-top:30px;
+
+
+    border-top:1px solid #dbe3ec;
+
+
+    color:#64748b;
+
+
+    font-size:14px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    SMOOTH EFFECTS
+========================================================== */
+
+
+.ep-card,
+.ep-table-panel,
+.ep-toolbar,
+.summary-box{
+
+
+    animation:fadeUp .5s ease;
+
+
+}
+
+
+
+
+
+@keyframes fadeUp{
+
+
+    from{
+
+
+        opacity:0;
+
+
+        transform:translateY(20px);
+
+
+    }
+
+
+    to{
+
+
+        opacity:1;
+
+
+        transform:translateY(0);
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+                    RESPONSIVE
+========================================================== */
+
+
+
+@media(max-width:1200px){
+
+
+    .ep-cards{
+
+
+        grid-template-columns:repeat(2,1fr);
+
+
+    }
+
+
+
+    .ep-summary{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:992px){
+
+
+    .ep-container{
+
+
+        flex-direction:column;
+
+
+    }
+
+
+
+
+    .ep-sidebar{
+
+
+        width:100%;
+
+
+    }
+
+
+
+
+
+    .ep-header{
+
+
+        flex-direction:column;
+
+
+        align-items:flex-start;
+
+
+    }
+
+
+
+
+
+    .ep-toolbar{
+
+
+        flex-direction:column;
+
+
+        gap:20px;
+
+
+        align-items:flex-start;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:768px){
+
+
+    .ep-main{
+
+
+        padding:18px;
+
+
+    }
+
+
+
+
+
+    .ep-header-right{
+
+
+        width:100%;
+
+
+        flex-wrap:wrap;
+
+
+    }
+
+
+
+
+
+    .ep-search-box{
+
+
+        width:100%;
+
+
+    }
+
+
+
+
+
+    .ep-cards{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+
+
+    .form-row{
+
+
+        grid-template-columns:1fr;
+
+
+    }
+
+
+
+
+
+    .ep-modal-box{
+
+
+        width:90%;
+
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+@media(max-width:576px){
+
+
+    .ep-toolbar-left,
+    .ep-toolbar-right{
+
+
+        width:100%;
+
+
+        flex-direction:column;
+
+
+    }
+
+
+
+
+
+    .ep-add-btn,
+    .ep-action-btn,
+    .ep-filter{
+
+
+        width:100%;
+
+
+        justify-content:center;
+
+
+    }
+
+
+
+}

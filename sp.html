@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- ==========================================================
+                            META TAGS
+    ========================================================== -->
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <!-- ==========================================================
+                            TITLE
+    ========================================================== -->
+
+    <title>Bank Salary Management System | Salary</title>
+
+    <!-- ==========================================================
+                        FONT AWESOME
+    ========================================================== -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- ==========================================================
+                        SALARY CSS
+    ========================================================== -->
+
+    <link rel="stylesheet" href="../Css/sp.css">
+
+    <!-- ==========================================================
+                    NOTIFICATION CSS
+    ========================================================== -->
+
+    <link rel="stylesheet" href="../Css/notification.css">
+
+</head>
+
+<body>
+
+<!-- ==========================================================
+                    SALARY MODULE
+========================================================== -->
+
+<main class="sp-container">
+
+<!-- ==========================================================
+                    SIDEBAR
+========================================================== -->
+
+<aside class="sp-sidebar">
+
+    <!-- Logo -->
+
+    <div class="sp-logo">
+
+        <i class="fa-solid fa-building-columns"></i>
+
+        <div>
+
+            <h2>Axiora</h2>
+
+            <p>Salary Module</p>
+
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <nav class="sp-menu">
+
+        <a href="ds.html" class="sp-menu-item">
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>Dashboard</span>
+
+        </a>
+
+        <a href="ep.html" class="sp-menu-item">
+
+            <i class="fa-solid fa-users"></i>
+
+            <span>Employees</span>
+
+        </a>
+
+        <a href="sp.html"
+           class="sp-menu-item sp-active">
+
+            <i class="fa-solid fa-money-bill-wave"></i>
+
+            <span>Salary</span>
+
+        </a>
+
+        <a href="ap.html" class="sp-menu-item">
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <span>Attendance</span>
+
+        </a>
+
+        <a href="rp.html" class="sp-menu-item">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <span>Reports</span>
+
+        </a>
+
+        <a href="setting.html" class="sp-menu-item">
+
+            <i class="fa-solid fa-gear"></i>
+
+            <span>Settings</span>
+
+        </a>
+
+        <a href="lp.html" class="sp-menu-item">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            <span>Logout</span>
+
+        </a>
+
+    </nav>
+
+</aside>
+
+<!-- ==========================================================
+                    MAIN CONTENT
+========================================================== -->
+
+<section class="sp-main">
+    <!-- ==========================================================
+                    SALARY HEADER
+========================================================== -->
+
+<header class="sp-header">
+
+    <div class="sp-header-left">
+
+        <h1>Salary Management</h1>
+
+        <p>Manage Employee Salary & Payroll</p>
+
+    </div>
+
+    <div class="sp-header-center">
+
+        <div class="sp-search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="sp-search"
+                placeholder="Search Employee...">
+
+        </div>
+
+    </div>
+
+    <div class="sp-header-right">
+
+        <div class="sp-date-time">
+
+            <span id="sp-date">
+
+                10 July 2026
+
+            </span>
+
+            <span id="sp-time">
+
+                10:30 AM
+
+            </span>
+
+        </div>
+
+        <button class="sp-notification">
+
+            <i class="fa-solid fa-bell"></i>
+
+        </button>
+
+        <div class="sp-profile">
+
+            <i class="fa-solid fa-user"></i>
+
+            <div>
+
+                <h4>Administrator</h4>
+
+                <p>Bank Admin</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+<!-- ==========================================================
+                    SALARY SUMMARY CARDS
+========================================================== -->
+
+<section class="sp-cards">
+
+    <div class="sp-card">
+
+        <i class="fa-solid fa-wallet"></i>
+
+        <h3>Total Monthly Salary</h3>
+
+        <h2>$250,000</h2>
+
+    </div>
+
+    <div class="sp-card">
+
+        <i class="fa-solid fa-circle-check"></i>
+
+        <h3>Paid Salary</h3>
+
+        <h2>$185,000</h2>
+
+    </div>
+
+    <div class="sp-card">
+
+        <i class="fa-solid fa-clock"></i>
+
+        <h3>Pending Salary</h3>
+
+        <h2>$65,000</h2>
+
+    </div>
+
+    <div class="sp-card">
+
+        <i class="fa-solid fa-users"></i>
+
+        <h3>Total Employees</h3>
+
+        <h2>250</h2>
+
+    </div>
+
+    <div class="sp-card">
+
+        <i class="fa-solid fa-building"></i>
+
+        <h3>Departments</h3>
+
+        <h2>12</h2>
+
+    </div>
+
+    <div class="sp-card">
+
+        <i class="fa-solid fa-chart-line"></i>
+
+        <h3>Payroll Status</h3>
+
+        <h2>98%</h2>
+
+    </div>
+
+</section>
+<!-- ==========================================================
+                    SALARY CONTENT
+========================================================== -->
+
+<section class="sp-content">
+
+    <!-- ==========================================================
+                        SALARY TABLE
+    ========================================================== -->
+
+    <div class="sp-panel">
+
+        <div class="sp-panel-header">
+
+            <h2>Employee Salary List</h2>
+
+            <div class="sp-filter">
+
+                <select id="sp-month">
+
+                    <option>July 2026</option>
+                    <option>June 2026</option>
+                    <option>May 2026</option>
+
+                </select>
+
+                <select id="sp-department">
+
+                    <option>All Departments</option>
+                    <option>Finance</option>
+                    <option>HR</option>
+                    <option>IT</option>
+                    <option>Accounts</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+        <table class="sp-table">
+
+            <thead>
+
+                <tr>
+
+                    <th>ID</th>
+
+                    <th>Name</th>
+
+                    <th>Department</th>
+
+                    <th>Basic</th>
+
+                    <th>Bonus</th>
+
+                    <th>Deduction</th>
+
+                    <th>Net Salary</th>
+
+                    <th>Status</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>EMP001</td>
+
+                    <td>Ali Khan</td>
+
+                    <td>Finance</td>
+
+                    <td>$2,500</td>
+
+                    <td>$300</td>
+
+                    <td>$100</td>
+
+                    <td>$2,700</td>
+
+                    <td>
+
+                        <span class="sp-status sp-paid">
+
+                            Paid
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="sp-btn-view">
+
+                            View
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>EMP002</td>
+
+                    <td>Ahmed Raza</td>
+
+                    <td>HR</td>
+
+                    <td>$2,100</td>
+
+                    <td>$150</td>
+
+                    <td>$50</td>
+
+                    <td>$2,200</td>
+
+                    <td>
+
+                        <span class="sp-status sp-pending">
+
+                            Pending
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="sp-btn-pay">
+
+                            Pay
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>EMP003</td>
+
+                    <td>Usman Tariq</td>
+
+                    <td>IT</td>
+
+                    <td>$3,000</td>
+
+                    <td>$400</td>
+
+                    <td>$150</td>
+
+                    <td>$3,250</td>
+
+                    <td>
+
+                        <span class="sp-status sp-paid">
+
+                            Paid
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="sp-btn-view">
+
+                            View
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>EMP004</td>
+
+                    <td>Hamza Ali</td>
+
+                    <td>Accounts</td>
+
+                    <td>$2,700</td>
+
+                    <td>$250</td>
+
+                    <td>$100</td>
+
+                    <td>$2,850</td>
+
+                    <td>
+
+                        <span class="sp-status sp-pending">
+
+                            Pending
+
+                        </span>
+
+                    </td>
+
+                    <td>
+
+                        <button class="sp-btn-pay">
+
+                            Pay
+
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+            <tr>
+    <td>EMP005</td>
+    <td>Bilal Ahmed</td>
+    <td>Finance</td>
+    <td>$2,800</td>
+    <td>$250</td>
+    <td>$100</td>
+    <td>$2,950</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP006</td>
+    <td>Hassan Ali</td>
+    <td>IT</td>
+    <td>$3,200</td>
+    <td>$350</td>
+    <td>$150</td>
+    <td>$3,400</td>
+    <td><span class="sp-status sp-pending">Pending</span></td>
+    <td><button class="sp-btn-pay">Pay</button></td>
+</tr>
+
+<tr>
+    <td>EMP007</td>
+    <td>Umer Farooq</td>
+    <td>HR</td>
+    <td>$2,400</td>
+    <td>$200</td>
+    <td>$75</td>
+    <td>$2,525</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP008</td>
+    <td>Saad Khan</td>
+    <td>Accounts</td>
+    <td>$2,650</td>
+    <td>$180</td>
+    <td>$80</td>
+    <td>$2,750</td>
+    <td><span class="sp-status sp-pending">Pending</span></td>
+    <td><button class="sp-btn-pay">Pay</button></td>
+</tr>
+
+<tr>
+    <td>EMP009</td>
+    <td>Talha Malik</td>
+    <td>Finance</td>
+    <td>$2,900</td>
+    <td>$300</td>
+    <td>$120</td>
+    <td>$3,080</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP010</td>
+    <td>Abdullah Khan</td>
+    <td>IT</td>
+    <td>$3,500</td>
+    <td>$450</td>
+    <td>$200</td>
+    <td>$3,750</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP011</td>
+    <td>Zain Ali</td>
+    <td>Accounts</td>
+    <td>$2,300</td>
+    <td>$150</td>
+    <td>$50</td>
+    <td>$2,400</td>
+    <td><span class="sp-status sp-pending">Pending</span></td>
+    <td><button class="sp-btn-pay">Pay</button></td>
+</tr>
+
+<tr>
+    <td>EMP012</td>
+    <td>Shahzaib Ahmed</td>
+    <td>HR</td>
+    <td>$2,550</td>
+    <td>$200</td>
+    <td>$90</td>
+    <td>$2,660</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP013</td>
+    <td>Muhammad Ali</td>
+    <td>Finance</td>
+    <td>$2,850</td>
+    <td>$250</td>
+    <td>$100</td>
+    <td>$3,000</td>
+    <td><span class="sp-status sp-pending">Pending</span></td>
+    <td><button class="sp-btn-pay">Pay</button></td>
+</tr>
+
+<tr>
+    <td>EMP014</td>
+    <td>Haider Raza</td>
+    <td>IT</td>
+    <td>$3,100</td>
+    <td>$300</td>
+    <td>$120</td>
+    <td>$3,280</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+<tr>
+    <td>EMP015</td>
+    <td>Fahad Hassan</td>
+    <td>Accounts</td>
+    <td>$2,750</td>
+    <td>$220</td>
+    <td>$80</td>
+    <td>$2,890</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP016</td>
+    <td>Ahsan Raza</td>
+    <td>Finance</td>
+    <td>$3,000</td>
+    <td>$300</td>
+    <td>$150</td>
+    <td>$3,150</td>
+    <td><span class="sp-status sp-pending">Pending</span></td>
+    <td><button class="sp-btn-pay">Pay</button></td>
+</tr>
+
+<tr>
+    <td>EMP017</td>
+    <td>Imran Khan</td>
+    <td>HR</td>
+    <td>$2,350</td>
+    <td>$180</td>
+    <td>$60</td>
+    <td>$2,470</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP018</td>
+    <td>Kamran Ali</td>
+    <td>IT</td>
+    <td>$3,450</td>
+    <td>$400</td>
+    <td>$180</td>
+    <td>$3,670</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP019</td>
+    <td>Rizwan Ahmed</td>
+    <td>Finance</td>
+    <td>$2,650</td>
+    <td>$200</td>
+    <td>$90</td>
+    <td>$2,760</td>
+    <td><span class="sp-status sp-pending">Pending</span></td>
+    <td><button class="sp-btn-pay">Pay</button></td>
+</tr>
+
+<tr>
+    <td>EMP020</td>
+    <td>Nouman Tariq</td>
+    <td>Accounts</td>
+    <td>$2,900</td>
+    <td>$250</td>
+    <td>$100</td>
+    <td>$3,050</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP021</td>
+    <td>Jawad Malik</td>
+    <td>IT</td>
+    <td>$3,250</td>
+    <td>$350</td>
+    <td>$150</td>
+    <td>$3,450</td>
+    <td><span class="sp-status sp-pending">Pending</span></td>
+    <td><button class="sp-btn-pay">Pay</button></td>
+</tr>
+
+<tr>
+    <td>EMP022</td>
+    <td>Danish Ali</td>
+    <td>HR</td>
+    <td>$2,450</td>
+    <td>$180</td>
+    <td>$70</td>
+    <td>$2,560</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+<tr>
+    <td>EMP023</td>
+    <td>Asad Mehmood</td>
+    <td>Finance</td>
+    <td>$2,800</td>
+    <td>$220</td>
+    <td>$100</td>
+    <td>$2,920</td>
+    <td><span class="sp-status sp-pending">Pending</span></td>
+    <td><button class="sp-btn-pay">Pay</button></td>
+</tr>
+
+<tr>
+    <td>EMP024</td>
+    <td>Sufyan Ahmad</td>
+    <td>Accounts</td>
+    <td>$3,150</td>
+    <td>$350</td>
+    <td>$120</td>
+    <td>$3,380</td>
+    <td><span class="sp-status sp-paid">Paid</span></td>
+    <td><button class="sp-btn-view">View</button></td>
+</tr>
+
+        </table>
+
+    </div>
+
+    <!-- ==========================================================
+                        PAYROLL OVERVIEW
+    ========================================================== -->
+
+    <div class="sp-panel">
+
+        <div class="sp-panel-header">
+
+            <h2>Payroll Overview</h2>
+
+        </div>
+
+        <div class="sp-overview">
+
+            <div class="sp-overview-card">
+
+                <i class="fa-solid fa-money-check-dollar"></i>
+
+                <h3>Today's Payments</h3>
+
+                <h2>18</h2>
+
+            </div>
+
+            <div class="sp-overview-card">
+
+                <i class="fa-solid fa-hourglass-half"></i>
+
+                <h3>Pending Payroll</h3>
+
+                <h2>08</h2>
+
+            </div>
+
+            <div class="sp-overview-card">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                <h3>Total Payroll</h3>
+
+                <h2>$250K</h2>
+
+            </div>
+
+            <div class="sp-overview-card">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <h3>Completed</h3>
+
+                <h2>98%</h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ==========================================================
+                    PAYROLL ANALYTICS
+========================================================== -->
+
+<section class="sp-bottom">
+
+    <!-- ==========================================================
+                        MONTHLY PAYROLL
+    ========================================================== -->
+
+    <div class="sp-panel">
+
+        <div class="sp-panel-header">
+
+            <h2>Monthly Payroll Analytics</h2>
+
+        </div>
+
+        <div class="sp-chart">
+
+            <div class="sp-chart-bar" style="height:65%;">
+
+                <span>Jan</span>
+
+            </div>
+
+            <div class="sp-chart-bar" style="height:80%;">
+
+                <span>Feb</span>
+
+            </div>
+
+            <div class="sp-chart-bar" style="height:75%;">
+
+                <span>Mar</span>
+
+            </div>
+
+            <div class="sp-chart-bar" style="height:90%;">
+
+                <span>Apr</span>
+
+            </div>
+
+            <div class="sp-chart-bar" style="height:85%;">
+
+                <span>May</span>
+
+            </div>
+
+            <div class="sp-chart-bar" style="height:95%;">
+
+                <span>Jun</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================================================
+                        RECENT SALARY ACTIVITY
+    ========================================================== -->
+
+    <div class="sp-panel">
+
+        <div class="sp-panel-header">
+
+            <h2>Recent Salary Activity</h2>
+
+        </div>
+
+        <div class="sp-notification-list">
+
+            <div class="sp-notification-item">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <p>Salary paid to Ali Khan.</p>
+
+            </div>
+
+            <div class="sp-notification-item">
+
+                <i class="fa-solid fa-money-check-dollar"></i>
+
+                <p>Payroll generated successfully.</p>
+
+            </div>
+
+            <div class="sp-notification-item">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <p>8 salary payments are pending.</p>
+
+            </div>
+
+            <div class="sp-notification-item">
+
+                <i class="fa-solid fa-file-invoice-dollar"></i>
+
+                <p>Monthly payroll report is ready.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    FOOTER
+========================================================== -->
+
+<footer class="sp-footer">
+
+    <p>
+
+        © 2026 Bank Salary Management System |
+        Salary Management Module
+
+    </p>
+
+</footer>
+
+</section>
+
+</main>
+
+<!-- ==========================================================
+                    NOTIFICATION
+========================================================== -->
+
+<div id="notification-container"></div>
+<!-- ==========================================================
+                    SALARY DETAILS MODAL
+========================================================== -->
+
+<div class="sp-modal-overlay" id="spSalaryModal">
+
+    <div class="sp-modal">
+
+        <div class="sp-modal-header">
+
+            <h2>Salary Details</h2>
+
+            <button id="spCloseModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <div class="sp-modal-body">
+
+            <div class="sp-modal-row">
+
+                <span>Employee ID</span>
+
+                <strong id="modalEmpId">-</strong>
+
+            </div>
+
+            <div class="sp-modal-row">
+
+                <span>Employee Name</span>
+
+                <strong id="modalEmpName">-</strong>
+
+            </div>
+
+            <div class="sp-modal-row">
+
+                <span>Department</span>
+
+                <strong id="modalDepartment">-</strong>
+
+            </div>
+
+            <div class="sp-modal-row">
+
+                <span>Basic Salary</span>
+
+                <strong id="modalBasic">-</strong>
+
+            </div>
+
+            <div class="sp-modal-row">
+
+                <span>Bonus</span>
+
+                <strong id="modalBonus">-</strong>
+
+            </div>
+
+            <div class="sp-modal-row">
+
+                <span>Deduction</span>
+
+                <strong id="modalDeduction">-</strong>
+
+            </div>
+
+            <div class="sp-modal-row">
+
+                <span>Net Salary</span>
+
+                <strong id="modalNet">-</strong>
+
+            </div>
+
+            <div class="sp-modal-row">
+
+                <span>Status</span>
+
+                <strong id="modalStatus">-</strong>
+
+            </div>
+
+        </div>
+
+        <div class="sp-modal-footer">
+
+            <button id="spModalCloseBtn">
+
+                Close
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- ==========================================================
+                    JAVASCRIPT
+========================================================== -->
+
+
+<script src="../Js/notification.js"></script>
+
+<script src="../Js/sp.js"></script>
+
+</body>
+
+</html>

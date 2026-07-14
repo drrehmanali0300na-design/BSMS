@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Settings | BSMS</title>
+
+<!-- FONT AWESOME -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<!-- CSS -->
+
+<link rel="stylesheet" href="../Css/notification.css">
+<link rel="stylesheet" href="../Css/ep.css">
+<link rel="stylesheet" href="../Css/setting.css">
+
+</head>
+
+<body>
+
+<!-- ==========================================================
+                    MAIN CONTAINER
+========================================================== -->
+
+<div class="container">
+
+<!-- ==========================================================
+                    SIDEBAR
+========================================================== -->
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<div class="logo-icon">
+
+<i class="fa-solid fa-building-columns"></i>
+
+</div>
+
+<div>
+
+<h2>BSMS</h2>
+
+<span>Settings Module</span>
+
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li>
+
+<a href="ds.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="ep.html">
+
+<i class="fa-solid fa-users"></i>
+
+Employees
+
+</a>
+
+</li>
+
+<li>
+
+<a href="sp.html">
+
+<i class="fa-solid fa-money-check-dollar"></i>
+
+Salary
+
+</a>
+
+</li>
+
+<li>
+
+<a href="ap.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+Attendance
+
+</a>
+
+</li>
+
+<li>
+
+<a href="rp.html">
+
+<i class="fa-solid fa-chart-column"></i>
+
+Reports
+
+</a>
+
+</li>
+
+<li>
+
+<a href="export.html">
+
+<i class="fa-solid fa-file-export"></i>
+
+Export
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="setting.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Settings
+
+</a>
+
+</li>
+
+<li>
+
+<a href="lp.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+<!-- ==========================================================
+                    MAIN CONTENT
+========================================================== -->
+
+<main class="main-content">
+
+<!-- ==========================================================
+                    TOPBAR
+========================================================== -->
+
+<header class="topbar">
+
+<div class="page-title">
+
+<h1>
+
+System Settings
+
+</h1>
+
+<p>
+
+Manage your BSMS preferences and account settings.
+
+</p>
+
+</div>
+
+<div class="top-actions">
+
+<!-- SEARCH -->
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+placeholder="Search Settings...">
+
+</div>
+
+<!-- DATE -->
+
+<div class="date-box">
+
+<h4 id="currentTime">
+
+09:30 AM
+
+</h4>
+
+<span id="currentDate">
+
+11 July 2026
+
+</span>
+
+</div>
+
+<!-- NOTIFICATION -->
+
+<button class="notification-btn">
+
+<i class="fa-solid fa-bell"></i>
+
+</button>
+
+<!-- ADMIN -->
+
+<div class="admin-box">
+
+<div class="admin-avatar">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+<div>
+
+<strong>
+
+Administrator
+
+</strong>
+
+<small>
+
+Bank Manager
+
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+<!-- ==========================================================
+                    PROFILE SETTINGS
+========================================================== -->
+
+<section class="settings-section">
+
+<div class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-user-gear"></i>
+
+Profile Settings
+
+</h2>
+
+<div class="settings-grid">
+
+<div class="input-group">
+
+<label>Full Name</label>
+
+<input
+type="text"
+value="Administrator">
+
+</div>
+
+<div class="input-group">
+
+<label>Email Address</label>
+
+<input
+type="email"
+value="admin@bsms.com">
+
+</div>
+
+<div class="input-group">
+
+<label>Phone Number</label>
+
+<input
+type="text"
+value="+92 300 1234567">
+
+</div>
+
+<div class="input-group">
+
+<label>Designation</label>
+
+<input
+type="text"
+value="Bank Manager">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+<!-- ==========================================================
+                    ACCOUNT SETTINGS
+========================================================== -->
+
+<section class="settings-section">
+
+<div class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-lock"></i>
+
+Change Password
+
+</h2>
+
+<div class="settings-grid">
+
+<div class="input-group">
+
+<label>Current Password</label>
+
+<input
+type="password"
+placeholder="Enter Current Password">
+
+</div>
+
+<div class="input-group">
+
+<label>New Password</label>
+
+<input
+type="password"
+placeholder="Enter New Password">
+
+</div>
+
+<div class="input-group">
+
+<label>Confirm Password</label>
+
+<input
+type="password"
+placeholder="Confirm Password">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    SYSTEM PREFERENCES
+========================================================== -->
+
+<section class="settings-section">
+
+<div class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-sliders"></i>
+
+System Preferences
+
+</h2>
+
+<div class="settings-grid">
+
+<div class="input-group">
+
+<label>Language</label>
+
+<select id="language">
+
+<option>English</option>
+
+<option>Urdu</option>
+
+<option>Arabic</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Currency</label>
+
+<select id="currency">
+
+<option>PKR</option>
+
+<option>USD</option>
+
+<option>AED</option>
+
+<option>EUR</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Time Zone</label>
+
+<select id="timezone">
+
+<option>Asia/Karachi</option>
+
+<option>Asia/Dubai</option>
+
+<option>Europe/London</option>
+
+<option>America/New_York</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Date Format</label>
+
+<select id="dateFormat">
+
+<option>DD/MM/YYYY</option>
+
+<option>MM/DD/YYYY</option>
+
+<option>YYYY-MM-DD</option>
+
+</select>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    NOTIFICATION SETTINGS
+========================================================== -->
+
+<section class="settings-section">
+
+<div class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-bell"></i>
+
+Notification Settings
+
+</h2>
+
+<div class="setting-item">
+
+<span>Email Notifications</span>
+
+<label class="switch">
+
+<input
+type="checkbox"
+checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-item">
+
+<span>SMS Notifications</span>
+
+<label class="switch">
+
+<input
+type="checkbox"
+checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-item">
+
+<span>Salary Alerts</span>
+
+<label class="switch">
+
+<input
+type="checkbox"
+checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-item">
+
+<span>Attendance Alerts</span>
+
+<label class="switch">
+
+<input
+type="checkbox">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ==========================================================
+                    APPEARANCE
+========================================================== -->
+
+<section class="settings-section">
+
+<div class="settings-card">
+
+<h2>
+
+<i class="fa-solid fa-palette"></i>
+
+Appearance
+
+</h2>
+
+<div class="setting-item">
+
+<span>Dark Mode</span>
+
+<label class="switch">
+
+<input
+type="checkbox"
+id="darkMode">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-item">
+
+<span>Compact Layout</span>
+
+<label class="switch">
+
+<input
+type="checkbox">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="setting-item">
+
+<span>Animations</span>
+
+<label class="switch">
+
+<input
+type="checkbox"
+checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</div>
+
+</section>
+<!-- ==========================================================
+                    SECURITY SETTINGS
+========================================================== -->
+
+<section class="settings-section">
+
+    <div class="settings-card">
+
+        <h2>
+
+            <i class="fa-solid fa-shield-halved"></i>
+
+            Security Settings
+
+        </h2>
+
+        <div class="setting-item">
+
+            <span>Two-Factor Authentication</span>
+
+            <label class="switch">
+
+                <input type="checkbox">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="setting-item">
+
+            <span>Login Alerts</span>
+
+            <label class="switch">
+
+                <input type="checkbox" checked>
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="setting-item">
+
+            <span>Automatic Logout (30 Minutes)</span>
+
+            <label class="switch">
+
+                <input type="checkbox" checked>
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    BACKUP SETTINGS
+========================================================== -->
+
+<section class="settings-section">
+
+    <div class="settings-card">
+
+        <h2>
+
+            <i class="fa-solid fa-database"></i>
+
+            Backup & Restore
+
+        </h2>
+
+        <div class="setting-item">
+
+            <span>Automatic Daily Backup</span>
+
+            <label class="switch">
+
+                <input type="checkbox" checked>
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+        <div class="setting-item">
+
+            <span>Cloud Backup</span>
+
+            <label class="switch">
+
+                <input type="checkbox">
+
+                <span class="slider"></span>
+
+            </label>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    SYSTEM INFORMATION
+========================================================== -->
+
+<section class="settings-section">
+
+    <div class="settings-card">
+
+        <h2>
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            System Information
+
+        </h2>
+
+        <div class="settings-grid">
+
+            <div class="input-group">
+
+                <label>Software Version</label>
+
+                <input type="text" value="BSMS v1.0" readonly>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Database</label>
+
+                <input type="text" value="Connected" readonly>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Server Status</label>
+
+                <input type="text" value="Online" readonly>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Last Backup</label>
+
+                <input type="text" value="Today - 09:00 AM" readonly>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    ACTION BUTTONS
+========================================================== -->
+
+<section class="settings-actions">
+
+    <button id="saveSettings">
+
+        <i class="fa-solid fa-floppy-disk"></i>
+
+        Save Changes
+
+    </button>
+
+    <button id="resetSettings">
+
+        <i class="fa-solid fa-rotate-left"></i>
+
+        Reset Settings
+
+    </button>
+
+</section>
+
+<!-- ==========================================================
+                    FOOTER
+========================================================== -->
+
+<footer class="page-footer">
+
+    <div class="footer-left">
+
+        <p>
+
+            © 2026 Bank Salary Management System
+
+        </p>
+
+    </div>
+
+    <div class="footer-right">
+
+        <span>
+
+            Settings Module v1.0
+
+        </span>
+
+    </div>
+
+</footer>
+
+</main>
+
+<!-- ==========================================================
+                    END MAIN CONTENT
+========================================================== -->
+
+</div>
+
+<!-- ==========================================================
+                    NOTIFICATION CONTAINER
+========================================================== -->
+
+<div class="notification-container"></div>
+
+<!-- ==========================================================
+                    JAVASCRIPT
+========================================================== -->
+
+<script src="../Js/notification.js"></script>
+<script src="../Js/setting.js"></script>
+
+</body>
+</html>

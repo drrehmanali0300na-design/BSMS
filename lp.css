@@ -1,0 +1,611 @@
+/* ==========================================================
+                        RESET
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ==========================================================
+                        BODY
+========================================================== */
+
+body{
+
+    font-family:"Segoe UI",Arial,sans-serif;
+
+    min-height:100vh;
+
+    color:#ffffff;
+
+    overflow:hidden;
+
+    background:
+    radial-gradient(circle at top left,#1d4ed8 0%,transparent 30%),
+    radial-gradient(circle at bottom right,#0891b2 0%,transparent 35%),
+    linear-gradient(135deg,#030712,#071427,#0b1b34);
+
+}
+
+/* ==========================================================
+                    LOGIN CONTAINER
+========================================================== */
+
+.lp-container{
+
+    width:100%;
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:70px;
+
+    position:relative;
+
+}
+
+/* ==========================================================
+                    BACKGROUND GLOW
+========================================================== */
+
+.lp-container::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:420px;
+
+    height:420px;
+
+    top:-120px;
+
+    left:-120px;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    filter:blur(160px);
+
+    opacity:.18;
+
+}
+
+.lp-container::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:350px;
+
+    height:350px;
+
+    right:-100px;
+
+    bottom:-100px;
+
+    border-radius:50%;
+
+    background:#06b6d4;
+
+    filter:blur(150px);
+
+    opacity:.15;
+
+}
+
+/* ==========================================================
+                    LEFT PANEL
+========================================================== */
+
+.lp-left-panel{
+
+    flex:1;
+
+    display:flex;
+
+    align-items:center;
+
+    z-index:2;
+
+}
+
+.lp-brand{
+
+    max-width:520px;
+
+}
+
+.lp-logo{
+
+    width:90px;
+
+    height:90px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:24px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.12);
+
+    backdrop-filter:blur(15px);
+
+    box-shadow:0 0 35px rgba(37,99,235,.35);
+
+    margin-bottom:35px;
+
+}
+
+.lp-logo i{
+
+    font-size:42px;
+
+    color:#60a5fa;
+
+}
+
+.lp-title{
+
+    font-size:48px;
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+}
+
+.lp-description{
+
+    font-size:18px;
+
+    color:#b8c4d9;
+
+    line-height:1.8;
+
+}
+
+/* ==========================================================
+                    RIGHT PANEL
+========================================================== */
+
+.lp-right-panel{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:2;
+
+}
+/* ==========================================================
+                    LOGIN CARD
+========================================================== */
+
+.lp-login-card{
+
+    width:100%;
+
+    max-width:460px;
+
+    padding:45px;
+
+    border-radius:28px;
+
+    background:rgba(17,24,39,.72);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    -webkit-backdrop-filter:blur(18px);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,.45),
+    0 0 40px rgba(37,99,235,.18);
+
+}
+
+/* ==========================================================
+                    CARD HEADER
+========================================================== */
+
+.lp-card-header{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+}
+
+.lp-heading{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.lp-sub-heading{
+
+    font-size:15px;
+
+    color:#94a3b8;
+
+    line-height:1.7;
+
+}
+
+/* ==========================================================
+                    LOGIN FORM
+========================================================== */
+
+.lp-form{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+}
+
+/* ==========================================================
+                    INPUT GROUP
+========================================================== */
+
+.lp-input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+
+}
+
+.lp-input-group label{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:#e5e7eb;
+
+}
+
+/* ==========================================================
+                    INPUT BOX
+========================================================== */
+
+.lp-input-box{
+
+    height:58px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:0 18px;
+
+    border-radius:14px;
+
+    background:rgba(255,255,255,.05);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    transition:.3s;
+
+}
+
+.lp-input-box:hover{
+
+    border-color:#2563eb;
+
+}
+
+.lp-input-box:focus-within{
+
+    border-color:#3b82f6;
+
+    box-shadow:0 0 15px rgba(59,130,246,.25);
+
+}
+
+.lp-input-box i{
+
+    font-size:18px;
+
+    color:#60a5fa;
+
+}
+
+.lp-input-box input{
+
+    flex:1;
+
+    height:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:none;
+
+    color:#ffffff;
+
+    font-size:15px;
+
+    font-family:inherit;
+
+}
+
+.lp-input-box input::placeholder{
+
+    color:#7c8ca5;
+
+}
+/* ==========================================================
+                    REMEMBER & FORGOT
+========================================================== */
+
+.lp-options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin:10px 0;
+
+}
+
+.lp-checkbox{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    cursor:pointer;
+
+    font-size:14px;
+
+    color:#cbd5e1;
+
+}
+
+.lp-checkbox input{
+
+    width:16px;
+
+    height:16px;
+
+    accent-color:#2563eb;
+
+    cursor:pointer;
+
+}
+
+.lp-forgot-password{
+
+    color:#60a5fa;
+
+    text-decoration:none;
+
+    font-size:14px;
+
+    transition:.3s;
+
+}
+
+.lp-forgot-password:hover{
+
+    color:#93c5fd;
+
+}
+
+/* ==========================================================
+                    LOGIN BUTTON
+========================================================== */
+
+.lp-login-btn{
+
+    width:100%;
+
+    height:58px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:14px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:700;
+
+    color:#ffffff;
+
+    background:linear-gradient(135deg,#2563eb,#0891b2);
+
+    transition:.35s;
+
+    box-shadow:0 15px 35px rgba(37,99,235,.35);
+
+}
+
+.lp-login-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 20px 45px rgba(37,99,235,.45);
+
+}
+
+.lp-login-btn:active{
+
+    transform:scale(.98);
+
+}
+
+/* ==========================================================
+                    RESPONSIVE
+========================================================== */
+
+@media(max-width:992px){
+
+    .lp-container{
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        gap:50px;
+
+        padding:40px 20px;
+
+    }
+
+    .lp-left-panel{
+
+        text-align:center;
+
+        justify-content:center;
+
+    }
+
+    .lp-brand{
+
+        max-width:100%;
+
+    }
+
+    .lp-logo{
+
+        margin:0 auto 25px;
+
+    }
+
+    .lp-title{
+
+        font-size:36px;
+
+    }
+
+    .lp-description{
+
+        font-size:16px;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .lp-login-card{
+
+        padding:30px 22px;
+
+    }
+
+    .lp-title{
+
+        font-size:30px;
+
+    }
+
+    .lp-heading{
+
+        font-size:28px;
+
+    }
+
+    .lp-options{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:15px;
+
+    }
+
+}
+/* ==========================================================
+                    MESSAGE
+========================================================== */
+
+.lp-message{
+
+    position:fixed;
+
+    top:25px;
+
+    right:25px;
+
+    padding:15px 22px;
+
+    border-radius:12px;
+
+    color:#fff;
+
+    font-weight:600;
+
+    opacity:0;
+
+    transform:translateY(-20px);
+
+    transition:.3s;
+
+    pointer-events:none;
+
+}
+
+.lp-message.success{
+
+    background:#16a34a;
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+.lp-message.error{
+
+    background:#dc2626;
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}

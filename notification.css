@@ -1,0 +1,404 @@
+/* ==========================================================
+                BANK SYSTEM NOTIFICATION
+                PART 1
+========================================================== */
+
+/* ==========================================================
+                RESET
+========================================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* ==========================================================
+                CONTAINER
+========================================================== */
+
+.notification-container{
+
+    position:fixed;
+
+    top:20px;
+
+    right:20px;
+
+    width:360px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+
+    z-index:99999;
+
+    pointer-events:none;
+
+}
+
+/* ==========================================================
+                NOTIFICATION BOX
+========================================================== */
+
+.notification{
+
+    position:relative;
+
+    display:flex;
+
+    align-items:flex-start;
+
+    gap:15px;
+
+    padding:18px;
+
+    background:#ffffff;
+
+    border-left:5px solid #3b82f6;
+
+    border-radius:12px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.12);
+
+    overflow:hidden;
+
+    pointer-events:auto;
+
+    animation:notificationSlide .35s ease;
+
+}
+
+/* ==========================================================
+                ICON
+========================================================== */
+
+.notification i{
+
+    width:45px;
+
+    height:45px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    font-size:18px;
+
+    flex-shrink:0;
+
+}
+
+/* ==========================================================
+                CONTENT
+========================================================== */
+
+.notification-content{
+
+    flex:1;
+
+}
+
+.notification-content h4{
+
+    font-size:16px;
+
+    color:#1e293b;
+
+    margin-bottom:4px;
+
+}
+
+.notification-content p{
+
+    font-size:13px;
+
+    color:#64748b;
+
+    line-height:1.5;
+
+}
+
+/* ==========================================================
+                SUCCESS
+========================================================== */
+
+.notification.success{
+
+    border-left-color:#22c55e;
+
+}
+
+.notification.success i{
+
+    background:#dcfce7;
+
+    color:#16a34a;
+
+}
+
+/* ==========================================================
+                ERROR
+========================================================== */
+
+.notification.error{
+
+    border-left-color:#ef4444;
+
+}
+
+.notification.error i{
+
+    background:#fee2e2;
+
+    color:#dc2626;
+
+}
+
+/* ==========================================================
+                WARNING
+========================================================== */
+
+.notification.warning{
+
+    border-left-color:#f59e0b;
+
+}
+
+.notification.warning i{
+
+    background:#fef3c7;
+
+    color:#d97706;
+
+}
+
+/* ==========================================================
+                INFO
+========================================================== */
+
+.notification.info{
+
+    border-left-color:#3b82f6;
+
+}
+
+.notification.info i{
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+}
+/* ==========================================================
+                BANK SYSTEM NOTIFICATION
+                PART 2
+========================================================== */
+
+/* ==========================================================
+                CLOSE BUTTON
+========================================================== */
+
+.notification-close{
+
+    width:30px;
+
+    height:30px;
+
+    border:none;
+
+    background:transparent;
+
+    color:#64748b;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    border-radius:6px;
+
+    transition:.2s;
+
+    flex-shrink:0;
+
+}
+
+.notification-close:hover{
+
+    background:#f1f5f9;
+
+    color:#0f172a;
+
+}
+
+/* ==========================================================
+                PROGRESS BAR
+========================================================== */
+
+.notification-progress{
+
+    position:absolute;
+
+    left:0;
+
+    bottom:0;
+
+    width:100%;
+
+    height:4px;
+
+    background:#e5e7eb;
+
+}
+
+.notification-progress span{
+
+    display:block;
+
+    width:100%;
+
+    height:100%;
+
+    animation:notificationProgress 4s linear forwards;
+
+}
+
+.notification.success .notification-progress span{
+
+    background:#22c55e;
+
+}
+
+.notification.error .notification-progress span{
+
+    background:#ef4444;
+
+}
+
+.notification.warning .notification-progress span{
+
+    background:#f59e0b;
+
+}
+
+.notification.info .notification-progress span{
+
+    background:#3b82f6;
+
+}
+
+/* ==========================================================
+                HOVER EFFECT
+========================================================== */
+
+.notification{
+
+    transition:
+
+    transform .25s ease,
+
+    box-shadow .25s ease;
+
+}
+
+.notification:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 16px 35px rgba(0,0,0,.16);
+
+}
+
+/* ==========================================================
+                ANIMATIONS
+========================================================== */
+
+@keyframes notificationSlide{
+
+    from{
+
+        opacity:0;
+
+        transform:translateX(100%);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+}
+
+@keyframes notificationHide{
+
+    from{
+
+        opacity:1;
+
+        transform:translateX(0);
+
+    }
+
+    to{
+
+        opacity:0;
+
+        transform:translateX(100%);
+
+    }
+
+}
+
+@keyframes notificationProgress{
+
+    from{
+
+        width:100%;
+
+    }
+
+    to{
+
+        width:0%;
+
+    }
+
+}
+
+/* ==========================================================
+                RESPONSIVE
+========================================================== */
+
+@media(max-width:768px){
+
+    .notification-container{
+
+        left:15px;
+
+        right:15px;
+
+        width:auto;
+
+    }
+
+    .notification{
+
+        padding:16px;
+
+    }
+
+}

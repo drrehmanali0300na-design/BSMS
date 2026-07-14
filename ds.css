@@ -1,0 +1,1156 @@
+/* ==========================================================
+                        RESET
+========================================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+/* ==========================================================
+                        BODY
+========================================================== */
+
+body{
+
+    font-family:"Segoe UI",Tahoma,sans-serif;
+
+    background:#eef2f7;
+
+    color:#1f2937;
+
+}
+
+/* ==========================================================
+                    DASHBOARD LAYOUT
+========================================================== */
+
+.ds-container{
+
+    display:flex;
+
+    min-height:100vh;
+
+}
+
+/* ==========================================================
+                        SIDEBAR
+========================================================== */
+
+.ds-sidebar{
+
+    width:260px;
+
+    background:#1e293b;
+
+    color:#ffffff;
+
+    padding:25px 18px;
+
+}
+
+/* ==========================================================
+                        LOGO
+========================================================== */
+
+.ds-logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding-bottom:25px;
+
+    margin-bottom:25px;
+
+    border-bottom:1px solid rgba(255,255,255,.10);
+
+}
+
+.ds-logo i{
+
+    width:50px;
+
+    height:50px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    font-size:20px;
+
+}
+
+.ds-logo h2{
+
+    font-size:22px;
+
+    margin-bottom:3px;
+
+}
+
+.ds-logo p{
+
+    font-size:13px;
+
+    color:#cbd5e1;
+
+}
+
+/* ==========================================================
+                        MENU
+========================================================== */
+
+.ds-menu{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:6px;
+
+}
+
+.ds-menu-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    padding:14px 16px;
+
+    border-radius:10px;
+
+    text-decoration:none;
+
+    color:#e2e8f0;
+
+    transition:background .2s;
+
+}
+
+.ds-menu-item i{
+
+    width:20px;
+
+    text-align:center;
+
+}
+
+.ds-menu-item:hover{
+
+    background:#334155;
+
+}
+
+.ds-active{
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}
+
+/* ==========================================================
+                        MAIN
+========================================================== */
+
+.ds-main{
+
+    flex:1;
+
+    padding:30px;
+
+}
+/* ==========================================================
+                    DASHBOARD HEADER
+========================================================== */
+
+.ds-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:30px;
+
+    gap:20px;
+
+}
+
+.ds-header-left h1{
+
+    font-size:30px;
+
+    color:#1e293b;
+
+    margin-bottom:5px;
+
+}
+
+.ds-header-left p{
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+/* ==========================================================
+                    SEARCH BOX
+========================================================== */
+
+.ds-header-center{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.ds-search-box{
+
+    width:100%;
+
+    max-width:420px;
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:10px;
+
+    padding:12px 15px;
+
+}
+
+.ds-search-box i{
+
+    color:#64748b;
+
+}
+
+.ds-search-box input{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:transparent;
+
+    font-size:15px;
+
+    color:#1e293b;
+
+}
+
+.ds-search-box input::placeholder{
+
+    color:#94a3b8;
+
+}
+
+/* ==========================================================
+                    HEADER RIGHT
+========================================================== */
+
+.ds-header-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+/* ==========================================================
+                    DATE & TIME
+========================================================== */
+
+.ds-date-time{
+
+    text-align:right;
+
+}
+
+.ds-date-time span{
+
+    display:block;
+
+    font-size:13px;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+                    NOTIFICATION
+========================================================== */
+
+.ds-notification{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    color:#1e293b;
+
+}
+
+.ds-notification:hover{
+
+    background:#f8fafc;
+
+}
+
+/* ==========================================================
+                    PROFILE
+========================================================== */
+
+.ds-profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:10px;
+
+    padding:8px 15px;
+
+}
+
+.ds-profile i{
+
+    width:42px;
+
+    height:42px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+    font-size:16px;
+
+}
+
+.ds-profile h4{
+
+    font-size:15px;
+
+    color:#1e293b;
+
+}
+
+.ds-profile p{
+
+    font-size:12px;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+                    DASHBOARD CARDS
+========================================================== */
+
+.ds-cards{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+.ds-card{
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:12px;
+
+    padding:22px;
+
+}
+
+.ds-card i{
+
+    font-size:24px;
+
+    color:#2563eb;
+
+    margin-bottom:15px;
+
+}
+
+.ds-card h3{
+
+    font-size:14px;
+
+    color:#64748b;
+
+    font-weight:500;
+
+    margin-bottom:8px;
+
+}
+
+.ds-card h2{
+
+    font-size:28px;
+
+    color:#1e293b;
+
+    font-weight:700;
+
+}
+/* ==========================================================
+                    CONTENT SECTION
+========================================================== */
+
+.ds-content{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================================================
+                    PANEL
+========================================================== */
+
+.ds-panel{
+
+    background:#ffffff;
+
+    border:1px solid #dbe3ec;
+
+    border-radius:12px;
+
+    padding:22px;
+
+}
+
+/* ==========================================================
+                    PANEL HEADER
+========================================================== */
+
+.ds-panel-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.ds-panel-header h2{
+
+    font-size:20px;
+
+    color:#1e293b;
+
+}
+
+.ds-panel-header a{
+
+    text-decoration:none;
+
+    color:#2563eb;
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+/* ==========================================================
+                    TABLE
+========================================================== */
+
+.ds-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+.ds-table thead{
+
+    background:#f8fafc;
+
+}
+
+.ds-table th{
+
+    padding:14px;
+
+    text-align:left;
+
+    font-size:14px;
+
+    color:#475569;
+
+    border-bottom:1px solid #e2e8f0;
+
+}
+
+.ds-table td{
+
+    padding:14px;
+
+    font-size:14px;
+
+    color:#334155;
+
+    border-bottom:1px solid #edf2f7;
+
+}
+
+/* ==========================================================
+                    STATUS
+========================================================== */
+
+.ds-status{
+
+    display:inline-block;
+
+    padding:6px 14px;
+
+    border-radius:20px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+.ds-active-status{
+
+    background:#dcfce7;
+
+    color:#15803d;
+
+}
+
+.ds-leave-status{
+
+    background:#fef3c7;
+
+    color:#b45309;
+
+}
+
+/* ==========================================================
+                    QUICK OVERVIEW
+========================================================== */
+
+.ds-overview{
+
+    display:grid;
+
+    gap:15px;
+
+}
+
+.ds-overview-card{
+
+    background:#f8fafc;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:10px;
+
+    padding:18px;
+
+}
+
+.ds-overview-card i{
+
+    font-size:22px;
+
+    color:#2563eb;
+
+    margin-bottom:12px;
+
+}
+
+.ds-overview-card h3{
+
+    font-size:14px;
+
+    color:#64748b;
+
+    font-weight:500;
+
+    margin-bottom:8px;
+
+}
+
+.ds-overview-card h2{
+
+    font-size:24px;
+
+    color:#1e293b;
+
+}
+/* ==========================================================
+                    BOTTOM SECTION
+========================================================== */
+
+.ds-bottom{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:20px;
+
+    margin-bottom:30px;
+
+}
+
+/* ==========================================================
+                    CHART
+========================================================== */
+
+.ds-chart{
+
+    height:260px;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    justify-content:space-between;
+
+    gap:12px;
+
+    margin-top:20px;
+
+}
+
+.ds-chart-bar{
+
+    flex:1;
+
+    background:#2563eb;
+
+    border-radius:6px 6px 0 0;
+
+    position:relative;
+
+    min-height:60px;
+
+}
+
+.ds-chart-bar span{
+
+    position:absolute;
+
+    bottom:-28px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:13px;
+
+    color:#64748b;
+
+}
+
+/* ==========================================================
+                    NOTIFICATION LIST
+========================================================== */
+
+.ds-notification-list{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.ds-notification-item{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    padding:14px;
+
+    background:#f8fafc;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:10px;
+
+}
+
+.ds-notification-item i{
+
+    width:40px;
+
+    height:40px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#2563eb;
+
+    color:#ffffff;
+
+}
+
+.ds-notification-item p{
+
+    font-size:14px;
+
+    color:#334155;
+
+    line-height:1.5;
+
+}
+
+/* ==========================================================
+                    FOOTER
+========================================================== */
+
+.ds-footer{
+
+    text-align:center;
+
+    padding:18px;
+
+    border-top:1px solid #dbe3ec;
+
+    color:#64748b;
+
+    font-size:14px;
+
+}
+
+/* ==========================================================
+                    SCROLLBAR
+========================================================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:#f1f5f9;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#94a3b8;
+
+    border-radius:20px;
+
+}
+
+/* ==========================================================
+                    RESPONSIVE
+========================================================== */
+
+@media(max-width:1200px){
+
+    .ds-cards{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:992px){
+
+    .ds-container{
+
+        flex-direction:column;
+
+    }
+
+    .ds-sidebar{
+
+        width:100%;
+
+    }
+
+    .ds-content{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .ds-bottom{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .ds-header{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+    }
+
+    .ds-header-center{
+
+        width:100%;
+
+    }
+
+    .ds-search-box{
+
+        max-width:100%;
+
+    }
+
+    .ds-header-right{
+
+        width:100%;
+
+        justify-content:space-between;
+
+        flex-wrap:wrap;
+
+    }
+
+    .ds-cards{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .ds-table{
+
+        display:block;
+
+        overflow-x:auto;
+
+        white-space:nowrap;
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .ds-main{
+
+        padding:18px;
+
+    }
+
+    .ds-profile{
+
+        width:100%;
+
+    }
+
+}
+/* ==========================================================
+                    PREMIUM HOVER EFFECTS
+========================================================== */
+
+/* Sidebar Menu */
+
+.ds-menu-item{
+
+    transition:background .25s,color .25s,padding-left .25s;
+
+}
+
+.ds-menu-item:hover{
+
+    padding-left:22px;
+
+}
+
+/* Search Box */
+
+.ds-search-box{
+
+    transition:border-color .25s,box-shadow .25s;
+
+}
+
+.ds-search-box:focus-within{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 0 3px rgba(37,99,235,.12);
+
+}
+
+/* Cards */
+
+.ds-card{
+
+    transition:transform .25s,box-shadow .25s;
+
+}
+
+.ds-card:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+
+}
+
+/* Panels */
+
+.ds-panel{
+
+    transition:box-shadow .25s,border-color .25s;
+
+}
+
+.ds-panel:hover{
+
+    border-color:#cbd5e1;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.06);
+
+}
+
+/* Overview Cards */
+
+.ds-overview-card{
+
+    transition:transform .25s,box-shadow .25s;
+
+}
+
+.ds-overview-card:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 6px 14px rgba(0,0,0,.06);
+
+}
+
+/* Buttons */
+
+.ds-notification{
+
+    transition:background .25s,color .25s;
+
+}
+
+.ds-profile{
+
+    transition:box-shadow .25s;
+
+}
+
+.ds-profile:hover{
+
+    box-shadow:0 6px 16px rgba(0,0,0,.08);
+
+}
+
+/* Chart */
+
+.ds-chart-bar{
+
+    transition:opacity .25s;
+
+}
+
+.ds-chart-bar:hover{
+
+    opacity:.85;
+
+}
+/* ==========================================================
+                RECENT EMPLOYEE TABLE EFFECT
+========================================================== */
+
+.ds-table tbody tr{
+
+    transition:background .25s, transform .25s;
+
+}
+
+.ds-table tbody tr:hover{
+
+    background:#f8fafc;
+
+}
+
+
+/* ==========================================================
+                LATEST NOTIFICATION EFFECT
+========================================================== */
+
+.ds-notification-item{
+
+    transition:background .25s,
+    border-color .25s,
+    transform .25s,
+    box-shadow .25s;
+
+}
+
+.ds-notification-item:hover{
+
+    background:#ffffff;
+
+    border-color:#2563eb;
+
+    transform:translateX(5px);
+
+    box-shadow:0 5px 15px rgba(0,0,0,.06);
+
+}
+
+
+/* ==========================================================
+                EMPLOYEE PANEL EFFECT
+========================================================== */
+
+.ds-content .ds-panel:first-child{
+
+    transition:box-shadow .3s;
+
+}
+
+.ds-content .ds-panel:first-child:hover{
+
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+
+}
+
+
+/* ==========================================================
+                NOTIFICATION ICON
+========================================================== */
+
+.ds-notification-item i{
+
+    transition:transform .25s;
+
+}
+
+.ds-notification-item:hover i{
+
+    transform:scale(1.08);
+
+}
+.ds-notification:hover i{
+
+    animation:bellShake .5s;
+
+}
+
+
+@keyframes bellShake{
+
+    0%{
+        transform:rotate(0);
+    }
+
+    25%{
+        transform:rotate(15deg);
+    }
+
+    50%{
+        transform:rotate(-15deg);
+    }
+
+    100%{
+        transform:rotate(0);
+    }
+
+}

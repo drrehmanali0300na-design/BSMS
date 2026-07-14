@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Attendance Management | BSMS</title>
+
+<!-- Font Awesome -->
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<!-- CSS -->
+
+<link rel="stylesheet" href="../Css/notification.css">
+<link rel="stylesheet" href="../Css/ap.css">
+
+</head>
+
+<body>
+
+
+<!-- MAIN CONTAINER -->
+
+<div class="container">
+
+
+<!-- SIDEBAR -->
+
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<div class="logo-icon">
+
+<i class="fa-solid fa-building-columns"></i>
+
+</div>
+
+<div>
+
+<h2>BSMS</h2>
+
+<span>Attendance Module</span>
+
+</div>
+
+</div>
+
+<nav>
+
+<ul>
+
+<li>
+
+<a href="ds.html">
+
+<i class="fa-solid fa-house"></i>
+
+Dashboard
+
+</a>
+
+</li>
+
+<li>
+
+<a href="ep.html">
+
+<i class="fa-solid fa-users"></i>
+
+Employees
+
+</a>
+
+</li>
+
+<li>
+
+<a href="sp.html">
+
+<i class="fa-solid fa-money-check-dollar"></i>
+
+Salary
+
+</a>
+
+</li>
+
+<li class="active">
+
+<a href="ap.html">
+
+<i class="fa-solid fa-calendar-check"></i>
+
+Attendance
+
+</a>
+
+</li>
+
+<li>
+
+<a href="rp.html">
+
+<i class="fa-solid fa-chart-column"></i>
+
+Reports
+
+</a>
+
+</li>
+
+<li>
+
+<a href="export.html">
+
+<i class="fa-solid fa-file-pdf"></i>
+
+Export
+
+</a>
+
+</li>
+
+<li>
+
+<a href="setting.html">
+
+<i class="fa-solid fa-gear"></i>
+
+Settings
+
+</a>
+
+</li>
+
+<li>
+
+<a href="lp.html">
+
+<i class="fa-solid fa-right-from-bracket"></i>
+
+Logout
+
+</a>
+
+</li>
+
+</ul>
+
+</nav>
+
+</aside>
+
+
+<!-- MAIN CONTENT -->
+
+
+<main class="main-content">
+
+
+<!-- TOPBAR -->
+
+
+<header class="topbar">
+
+<div class="page-title">
+
+<h1>
+
+Attendance Management
+
+</h1>
+
+<p>
+
+Manage Daily Employee Attendance
+
+</p>
+
+</div>
+
+<div class="top-actions">
+
+<div class="search-box">
+
+<i class="fa-solid fa-magnifying-glass"></i>
+
+<input
+type="text"
+id="searchEmployee"
+placeholder="Search Employee">
+
+</div>
+
+<div class="date-box">
+
+<h4 id="currentTime">
+
+09:00 AM
+
+</h4>
+
+<span id="currentDate">
+
+11 July 2026
+
+</span>
+
+</div>
+
+<button class="notification-btn">
+
+<i class="fa-solid fa-bell"></i>
+
+</button>
+
+<div class="admin-box">
+
+<div class="admin-avatar">
+
+<i class="fa-solid fa-user"></i>
+
+</div>
+
+<div>
+
+<strong>
+
+Administrator
+
+</strong>
+
+<small>
+
+Bank Manager
+
+</small>
+
+</div>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- SUMMARY CARDS -->
+
+
+<section class="attendance-summary">
+
+<div class="summary-card">
+
+<div class="summary-icon blue">
+
+<i class="fa-solid fa-users"></i>
+
+</div>
+
+<div>
+
+<h2 id="totalEmployees">
+
+20
+
+</h2>
+
+<p>Total Employees</p>
+
+</div>
+
+</div>
+
+<div class="summary-card">
+
+<div class="summary-icon green">
+
+<i class="fa-solid fa-user-check"></i>
+
+</div>
+
+<div>
+
+<h2 id="presentEmployees">
+
+18
+
+</h2>
+
+<p>Present Today</p>
+
+</div>
+
+</div>
+
+<div class="summary-card">
+
+<div class="summary-icon red">
+
+<i class="fa-solid fa-user-xmark"></i>
+
+</div>
+
+<div>
+
+<h2 id="absentEmployees">
+
+1
+
+</h2>
+
+<p>Absent</p>
+
+</div>
+
+</div>
+
+<div class="summary-card">
+
+<div class="summary-icon orange">
+
+<i class="fa-solid fa-bed"></i>
+
+</div>
+
+<div>
+
+<h2 id="leaveEmployees">
+
+1
+
+</h2>
+
+<p>On Leave</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PART 1 END -->
+ 
+                    <!-- ATTENDANCE CONTROL PANEL -->
+
+
+<section class="attendance-panel">
+
+    <div class="panel-left">
+
+        <h2>
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            Today's Attendance
+
+        </h2>
+
+        <p>
+
+            Manage employee attendance records.
+
+        </p>
+
+    </div>
+
+    <div class="panel-right">
+
+        <select id="departmentFilter">
+
+            <option value="all">All Departments</option>
+            <option value="Finance">Finance</option>
+            <option value="HR">Human Resource</option>
+            <option value="IT">IT</option>
+            <option value="Marketing">Marketing</option>
+            <option value="Sales">Sales</option>
+
+        </select>
+
+        <input
+        type="date"
+        id="attendanceDate">
+
+        <button id="markAllPresent">
+
+            <i class="fa-solid fa-check-double"></i>
+
+            Mark All Present
+
+        </button>
+
+    </div>
+
+</section>
+
+
+                    <!-- ATTENDANCE TABLE -->
+
+
+<section class="attendance-table-card">
+
+<table class="attendance-table">
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Employee</th>
+
+<th>Department</th>
+
+<th>Check In</th>
+
+<th>Check Out</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+
+<td>EMP001</td>
+
+<td>Ali Khan</td>
+
+<td>Finance</td>
+
+<td>09:00 AM</td>
+
+<td>05:00 PM</td>
+
+<td>
+
+<span class="status present">
+
+Present
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>EMP002</td>
+
+<td>Ahmed Ali</td>
+
+<td>IT</td>
+
+<td>09:12 AM</td>
+
+<td>05:05 PM</td>
+
+<td>
+
+<span class="status late">
+
+Late
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>EMP003</td>
+
+<td>Bilal Ahmed</td>
+
+<td>HR</td>
+
+<td>--</td>
+
+<td>--</td>
+
+<td>
+
+<span class="status leave">
+
+Leave
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>EMP004</td>
+
+<td>Usman Tariq</td>
+
+<td>Marketing</td>
+
+<td>--</td>
+
+<td>--</td>
+
+<td>
+
+<span class="status absent">
+
+Absent
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>EMP005</td>
+
+<td>Hamza Malik</td>
+
+<td>Sales</td>
+
+<td>08:57 AM</td>
+
+<td>05:02 PM</td>
+
+<td>
+
+<span class="status present">
+
+Present
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>EMP006</td>
+
+<td>Hassan Raza</td>
+
+<td>Finance</td>
+
+<td>09:01 AM</td>
+
+<td>05:00 PM</td>
+
+<td>
+
+<span class="status present">
+
+Present
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>EMP007</td>
+
+<td>Abdullah</td>
+
+<td>Sales</td>
+
+<td>09:18 AM</td>
+
+<td>05:07 PM</td>
+
+<td>
+
+<span class="status late">
+
+Late
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>EMP008</td>
+
+<td>Saad Ahmed</td>
+
+<td>IT</td>
+
+<td>08:55 AM</td>
+
+<td>05:00 PM</td>
+
+<td>
+
+<span class="status present">
+
+Present
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>EMP009</td>
+
+<td>Hamid Ali</td>
+
+<td>HR</td>
+
+<td>--</td>
+
+<td>--</td>
+
+<td>
+
+<span class="status leave">
+
+Leave
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td>EMP010</td>
+
+<td>Shahzaib</td>
+
+<td>Marketing</td>
+
+<td>--</td>
+
+<td>--</td>
+
+<td>
+
+<span class="status absent">
+
+Absent
+
+</span>
+
+</td>
+
+<td>
+
+<button class="viewAttendance">
+
+<i class="fa-solid fa-eye"></i>
+
+</button>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</section>
+
+
+                    <!-- QUICK OVERVIEW -->
+
+
+<section class="attendance-overview">
+
+<div class="overview-card">
+
+<i class="fa-solid fa-clock"></i>
+
+<div>
+
+<h3>Late Employees</h3>
+
+<p>Today</p>
+
+</div>
+
+<h2>03</h2>
+
+</div>
+
+<div class="overview-card">
+
+<i class="fa-solid fa-user-check"></i>
+
+<div>
+
+<h3>Checked In</h3>
+
+<p>Today</p>
+
+</div>
+
+<h2>18</h2>
+
+</div>
+
+<div class="overview-card">
+
+<i class="fa-solid fa-user-xmark"></i>
+
+<div>
+
+<h3>Absent</h3>
+
+<p>Today</p>
+
+</div>
+
+<h2>01</h2>
+
+</div>
+
+</section>
+
+<!-- ===========================
+        PART 2 END
+=========================== -->
+
+                    <!-- EMPLOYEE DETAILS MODAL -->
+
+<div class="attendance-modal" id="attendanceModal">
+
+    <div class="attendance-modal-box">
+
+        <!-- HEADER -->
+
+        <div class="modal-header">
+
+            <h2>
+
+                <i class="fa-solid fa-id-card"></i>
+
+                Employee Attendance Details
+
+            </h2>
+
+            <button id="closeAttendanceModal">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+        </div>
+
+        <!-- BODY -->
+
+        <div class="modal-body">
+
+            <div class="employee-profile">
+
+                <div class="employee-image">
+
+                    <i class="fa-solid fa-user"></i>
+
+                </div>
+
+                <div>
+
+                    <h2 id="employeeName">
+
+                        Ali Khan
+
+                    </h2>
+
+                    <p id="employeeID">
+
+                        EMP001
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="employee-info-grid">
+
+                <div class="info-card">
+
+                    <span>Department</span>
+
+                    <strong id="employeeDepartment">
+
+                        Finance
+
+                    </strong>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Date</span>
+
+                    <strong id="attendanceDay">
+
+                        11 July 2026
+
+                    </strong>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Check In</span>
+
+                    <strong id="checkInTime">
+
+                        09:00 AM
+
+                    </strong>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Check Out</span>
+
+                    <strong id="checkOutTime">
+
+                        05:00 PM
+
+                    </strong>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Status</span>
+
+                    <strong id="attendanceStatus">
+
+                        Present
+
+                    </strong>
+
+                </div>
+
+                <div class="info-card">
+
+                    <span>Total Hours</span>
+
+                    <strong id="workingHours">
+
+                        08 Hours
+
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+
+        <div class="modal-footer">
+
+            <button id="btnPresent">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                Present
+
+            </button>
+
+            <button id="btnLate">
+
+                <i class="fa-solid fa-clock"></i>
+
+                Late
+
+            </button>
+
+            <button id="btnLeave">
+
+                <i class="fa-solid fa-bed"></i>
+
+                Leave
+
+            </button>
+
+            <button id="btnAbsent">
+
+                <i class="fa-solid fa-circle-xmark"></i>
+
+                Absent
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+                    <!-- ATTENDANCE ANALYTICS -->
+
+
+<section class="attendance-analytics">
+
+    <div class="analytics-card">
+
+        <i class="fa-solid fa-business-time"></i>
+
+        <h3>Average Check In</h3>
+
+        <h2>09:05 AM</h2>
+
+    </div>
+
+    <div class="analytics-card">
+
+        <i class="fa-solid fa-user-clock"></i>
+
+        <h3>Late Employees</h3>
+
+        <h2>03</h2>
+
+    </div>
+
+    <div class="analytics-card">
+
+        <i class="fa-solid fa-chart-line"></i>
+
+        <h3>Attendance Rate</h3>
+
+        <h2>95%</h2>
+
+    </div>
+
+    <div class="analytics-card">
+
+        <i class="fa-solid fa-stopwatch"></i>
+
+        <h3>Average Hours</h3>
+
+        <h2>08 Hrs</h2>
+
+    </div>
+
+</section>
+
+
+                    <!-- RECENT ACTIVITY -->
+
+
+<section class="attendance-activity">
+
+    <div class="activity-header">
+
+        <h2>
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            Recent Activity
+
+        </h2>
+
+    </div>
+
+    <div class="activity-list">
+
+        <div class="activity-item">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <div>
+
+                <h4>Ali Khan marked Present</h4>
+
+                <span>Today • 09:00 AM</span>
+
+            </div>
+
+        </div>
+
+        <div class="activity-item">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <div>
+
+                <h4>Ahmed Ali marked Late</h4>
+
+                <span>Today • 09:12 AM</span>
+
+            </div>
+
+        </div>
+
+        <div class="activity-item">
+
+            <i class="fa-solid fa-bed"></i>
+
+            <div>
+
+                <h4>Bilal Ahmed is on Leave</h4>
+
+                <span>Today • Approved</span>
+
+            </div>
+
+        </div>
+
+        <div class="activity-item">
+
+            <i class="fa-solid fa-circle-xmark"></i>
+
+            <div>
+
+                <h4>Usman Tariq marked Absent</h4>
+
+                <span>Today • 09:45 AM</span>
+
+            </div>
+
+        </div>
+
+        <div class="activity-item">
+
+            <i class="fa-solid fa-user-check"></i>
+
+            <div>
+
+                <h4>Hamza Malik Checked In</h4>
+
+                <span>Today • 08:57 AM</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+                    <!-- PAGE FOOTER -->
+
+
+<footer class="page-footer">
+
+    <div class="footer-left">
+
+        <p>
+
+            © 2026 Bank Salary Management System
+
+        </p>
+
+    </div>
+
+    <div class="footer-right">
+
+        <span>
+
+            Attendance Management Module v2.0
+
+        </span>
+
+    </div>
+
+</footer>
+
+
+                    <!-- PART 3 END -->
+
+
+</main>
+
+</div>
+
+<!-- JS -->
+
+<script src="../Js/notification.js"></script>
+<script src="../Js/ap.js"></script>
+
+</body>
+
+</html>

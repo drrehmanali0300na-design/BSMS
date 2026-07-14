@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    
+                            <!-- META TAGS -->
+    
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+                            <!-- TITLE -->
+    
+
+    <title>Bank Salary Management System | Dashboard</title>
+
+   
+                       
+    
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    
+                        <!-- DASHBOARD CSS -->
+    
+    <link rel="stylesheet" href="../Css/ds.css">
+    <link rel="stylesheet" href="../Css/notification.css">
+
+</head>
+
+<body>
+
+
+                    <!-- DASHBOARD START -->
+
+
+<main class="ds-container">
+
+
+                    <!-- SIDEBAR -->
+
+
+<aside class="ds-sidebar">
+
+    <!-- Logo -->
+
+    <div class="ds-logo">
+
+        <i class="fa-solid fa-building-columns"></i>
+
+        <div>
+
+            <h2>Axiora</h2>
+
+            <p>Admin Panel</p>
+
+        </div>
+
+    </div>
+
+    <!-- Navigation -->
+
+    <nav class="ds-menu">
+
+        <a href="ds.html" class="ds-menu-item ds-active">
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>Dashboard</span>
+
+        </a>
+
+        <a href="ep.html" class="ds-menu-item">
+
+            <i class="fa-solid fa-users"></i>
+
+            <span>Employees</span>
+
+        </a>
+
+        <a href="sp.html" class="ds-menu-item">
+
+            <i class="fa-solid fa-money-bill-wave"></i>
+
+            <span>Salary</span>
+
+        </a>
+
+        <a href="ap.html" class="ds-menu-item">
+
+            <i class="fa-solid fa-calendar-check"></i>
+
+            <span>Attendance</span>
+
+        </a>
+
+        <a href="rp.html" class="ds-menu-item">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <span>Reports</span>
+
+        </a>
+        
+        <a href="export.html" class="ds-menu-item">
+
+            <i class="fa-solid fa-chart-column"></i>
+
+            <span>Export</span>
+
+        </a>
+        
+
+        <a href="setting.html" class="ds-menu-item">
+
+            <i class="fa-solid fa-gear"></i>
+
+            <span>Settings</span>
+
+        </a>
+
+        <a href="lp.html" class="ds-menu-item">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            <span>Logout</span>
+
+        </a>
+
+    </nav>
+
+</aside>
+
+
+                    <!-- MAIN CONTENT -->
+
+
+<section class="ds-main">
+    
+                    <!-- DASHBOARD HEADER -->
+
+<header class="ds-header">
+
+    <div class="ds-header-left">
+
+        <h1>Dashboard</h1>
+
+        <p>Welcome Back, Administrator</p>
+
+    </div>
+
+    <div class="ds-header-center">
+
+        <div class="ds-search-box">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                placeholder="Search Employees...">
+
+        </div>
+
+    </div>
+
+    <div class="ds-header-right">
+
+        <div class="ds-date-time">
+
+            <span id="ds-date">
+
+                09 July 2026
+
+            </span>
+
+            <span id="ds-time">
+
+                12:00 PM
+
+            </span>
+
+        </div>
+
+        <button class="ds-notification">
+
+            <i class="fa-solid fa-bell"></i>
+
+        </button>
+
+        <div class="ds-profile">
+
+            <i class="fa-solid fa-user"></i>
+
+            <div>
+
+                <h4>Admin</h4>
+
+                <p>Administrator</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+                    <!-- DASHBOARD CARDS -->
+
+
+<section class="ds-cards">
+
+    <div class="ds-card">
+
+        <i class="fa-solid fa-users"></i>
+
+        <h3>Total Employees</h3>
+
+        <h2>250</h2>
+
+    </div>
+
+    <div class="ds-card">
+
+        <i class="fa-solid fa-building"></i>
+
+        <h3>Departments</h3>
+
+        <h2>12</h2>
+
+    </div>
+
+    <div class="ds-card">
+
+        <i class="fa-solid fa-money-bill-wave"></i>
+
+        <h3>Monthly Salary</h3>
+
+        <h2>$25,000</h2>
+
+    </div>
+
+    <div class="ds-card">
+
+        <i class="fa-solid fa-user-check"></i>
+
+        <h3>Present Today</h3>
+
+        <h2>230</h2>
+
+    </div>
+
+    <div class="ds-card">
+
+        <i class="fa-solid fa-chart-line"></i>
+
+        <h3>Performance</h3>
+
+        <h2>98%</h2>
+
+    </div>
+
+    <div class="ds-card">
+
+        <i class="fa-solid fa-wallet"></i>
+
+        <h3>Pending Salary</h3>
+
+        <h2>08</h2>
+
+    </div>
+
+</section>
+
+                    <!-- DASHBOARD CONTENT -->
+
+
+<section class="ds-content">
+
+   
+                        <!-- RECENT EMPLOYEES -->
+    
+    <div class="ds-panel">
+
+        <div class="ds-panel-header">
+
+            <h2>Recent Employees</h2>
+
+            <a href="ep.html">View All</a>
+
+        </div>
+
+        <table class="ds-table">
+
+            <thead>
+                <tr>
+
+<td>EMP-001</td>
+<td>Ali Khan</td>
+<td>Finance</td>
+<td>$2,500</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-002</td>
+<td>Ahmed Raza</td>
+<td>IT Department</td>
+<td>$3,000</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-003</td>
+<td>Usman Tariq</td>
+<td>Human Resource</td>
+<td>$2,800</td>
+<td>
+<span class="ds-status ds-leave-status">
+Leave
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-004</td>
+<td>Hamza Ali</td>
+<td>Accounts</td>
+<td>$2,700</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-005</td>
+<td>Bilal Ahmed</td>
+<td>Operations</td>
+<td>$3,200</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-006</td>
+<td>Hassan Malik</td>
+<td>Finance</td>
+<td>$4,000</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-007</td>
+<td>Saad Hussain</td>
+<td>IT Department</td>
+<td>$3,600</td>
+<td>
+<span class="ds-status ds-inactive-status">
+Inactive
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-008</td>
+<td>Zain Abbas</td>
+<td>Marketing</td>
+<td>$2,900</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-009</td>
+<td>Adeel Ahmed</td>
+<td>Accounts</td>
+<td>$3,100</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-010</td>
+<td>Fahad Khan</td>
+<td>IT Department</td>
+<td>$4,500</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-011</td>
+<td>Talha Sheikh</td>
+<td>Human Resource</td>
+<td>$3,300</td>
+<td>
+<span class="ds-status ds-leave-status">
+Leave
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-012</td>
+<td>Ali Hassan</td>
+<td>Operations</td>
+<td>$3,700</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-013</td>
+<td>Muhammad Usman</td>
+<td>Finance</td>
+<td>$2,600</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-014</td>
+<td>Rizwan Ahmad</td>
+<td>Marketing</td>
+<td>$3,900</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-015</td>
+<td>Waqas Ali</td>
+<td>IT Department</td>
+<td>$4,200</td>
+<td>
+<span class="ds-status ds-inactive-status">
+Inactive
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-016</td>
+<td>Shahzaib Khan</td>
+<td>Finance</td>
+<td>$5,000</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-017</td>
+<td>Danish Ali</td>
+<td>IT Department</td>
+<td>$4,800</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-018</td>
+<td>Haris Ahmed</td>
+<td>Accounts</td>
+<td>$3,400</td>
+<td>
+<span class="ds-status ds-leave-status">
+Leave
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-019</td>
+<td>Saif Ullah</td>
+<td>Operations</td>
+<td>$3,500</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-020</td>
+<td>Arslan Javed</td>
+<td>Human Resource</td>
+<td>$4,600</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+<tr>
+
+<td>EMP-021</td>
+<td>Kamran Shah</td>
+<td>Marketing</td>
+<td>$3,200</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-022</td>
+<td>Adnan Tariq</td>
+<td>IT Department</td>
+<td>$4,700</td>
+<td>
+<span class="ds-status ds-inactive-status">
+Inactive
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-023</td>
+<td>Yasir Mehmood</td>
+<td>Finance</td>
+<td>$3,600</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-024</td>
+<td>Imran Ashraf</td>
+<td>Accounts</td>
+<td>$4,300</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-025</td>
+<td>Noman Ali</td>
+<td>Operations</td>
+<td>$3,800</td>
+<td>
+<span class="ds-status ds-leave-status">
+Leave
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-026</td>
+<td>Asad Hussain</td>
+<td>IT Department</td>
+<td>$5,500</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-027</td>
+<td>Muneeb Raza</td>
+<td>Human Resource</td>
+<td>$3,100</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-028</td>
+<td>Zubair Ahmed</td>
+<td>Marketing</td>
+<td>$3,400</td>
+<td>
+<span class="ds-status ds-inactive-status">
+Inactive
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-029</td>
+<td>Faisal Khan</td>
+<td>Finance</td>
+<td>$4,000</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-030</td>
+<td>Rehan Ahmed</td>
+<td>IT Department</td>
+<td>$5,200</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-031</td>
+<td>Ahsan Raza</td>
+<td>Finance</td>
+<td>$4,100</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-032</td>
+<td>Junaid Khan</td>
+<td>IT Department</td>
+<td>$4,600</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-033</td>
+<td>Shahbaz Ahmed</td>
+<td>Accounts</td>
+<td>$3,900</td>
+<td>
+<span class="ds-status ds-leave-status">
+Leave
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-034</td>
+<td>Owais Malik</td>
+<td>Operations</td>
+<td>$3,300</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-035</td>
+<td>Sami Ullah</td>
+<td>Human Resource</td>
+<td>$2,900</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-036</td>
+<td>Abdullah Khan</td>
+<td>Marketing</td>
+<td>$3,700</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-037</td>
+<td>Rashid Ali</td>
+<td>IT Department</td>
+<td>$4,900</td>
+<td>
+<span class="ds-status ds-inactive-status">
+Inactive
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-038</td>
+<td>Naveed Ahmad</td>
+<td>Finance</td>
+<td>$3,800</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-039</td>
+<td>Taha Saeed</td>
+<td>Accounts</td>
+<td>$3,600</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-040</td>
+<td>Yousuf Ali</td>
+<td>Operations</td>
+<td>$5,000</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+<tr>
+
+<td>EMP-041</td>
+<td>Rameez Khan</td>
+<td>Human Resource</td>
+<td>$3,500</td>
+<td>
+<span class="ds-status ds-leave-status">
+Leave
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-042</td>
+<td>Farhan Ahmed</td>
+<td>IT Department</td>
+<td>$5,600</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-043</td>
+<td>Saqlain Haider</td>
+<td>Marketing</td>
+<td>$3,800</td>
+<td>
+<span class="ds-status ds-inactive-status">
+Inactive
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-044</td>
+<td>Murtaza Ali</td>
+<td>Finance</td>
+<td>$4,300</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-045</td>
+<td>Hammad Raza</td>
+<td>IT Department</td>
+<td>$6,500</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-046</td>
+<td>Zeeshan Ahmed</td>
+<td>Finance</td>
+<td>$3,500</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-047</td>
+<td>Moiz Khan</td>
+<td>IT Department</td>
+<td>$6,200</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-048</td>
+<td>Ammar Hussain</td>
+<td>Accounts</td>
+<td>$2,600</td>
+<td>
+<span class="ds-status ds-leave-status">
+Leave
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-049</td>
+<td>Kashif Ali</td>
+<td>Operations</td>
+<td>$5,800</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-050</td>
+<td>Shayan Raza</td>
+<td>Human Resource</td>
+<td>$5,200</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-051</td>
+<td>Ehtisham Ahmed</td>
+<td>Marketing</td>
+<td>$4,700</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-052</td>
+<td>Azan Malik</td>
+<td>IT Department</td>
+<td>$5,000</td>
+<td>
+<span class="ds-status ds-inactive-status">
+Inactive
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-053</td>
+<td>Ibrahim Khan</td>
+<td>Finance</td>
+<td>$3,900</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-054</td>
+<td>Shoaib Ahmed</td>
+<td>Accounts</td>
+<td>$4,200</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-055</td>
+<td>Waleed Khan</td>
+<td>Operations</td>
+<td>$3,000</td>
+<td>
+<span class="ds-status ds-leave-status">
+Leave
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-056</td>
+<td>Haseeb Ali</td>
+<td>IT Department</td>
+<td>$7,000</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-057</td>
+<td>Abbas Raza</td>
+<td>Human Resource</td>
+<td>$4,500</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-058</td>
+<td>Noman Shah</td>
+<td>Marketing</td>
+<td>$3,600</td>
+<td>
+<span class="ds-status ds-inactive-status">
+Inactive
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-059</td>
+<td>Rauf Ahmed</td>
+<td>Finance</td>
+<td>$5,400</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+
+<tr>
+
+<td>EMP-060</td>
+<td>Hamid Ali</td>
+<td>IT Department</td>
+<td>$7,500</td>
+<td>
+<span class="ds-status ds-active-status">
+Active
+</span>
+</td>
+
+</tr>
+
+                <tr>
+
+                    <th>Employee ID</th>
+
+                    <th>Name</th>
+
+                    <th>Department</th>
+
+                    <th>Salary</th>
+
+                    <th>Status</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+
+                    <td>EMP-001</td>
+
+                    <td>Ali Khan</td>
+
+                    <td>Finance</td>
+
+                    <td>$2,500</td>
+
+                    <td>
+                        <span class="ds-status ds-active-status">
+                            Active
+                        </span>
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>EMP-002</td>
+
+                    <td>Ahmed Raza</td>
+
+                    <td>Human Resource</td>
+
+                    <td>$2,100</td>
+
+                    <td>
+                        <span class="ds-status ds-active-status">
+                            Active
+                        </span>
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>EMP-003</td>
+
+                    <td>Usman Tariq</td>
+
+                    <td>IT Department</td>
+
+                    <td>$3,000</td>
+
+                    <td>
+                        <span class="ds-status ds-leave-status">
+                            Leave
+                        </span>
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>EMP-004</td>
+
+                    <td>Hamza Ali</td>
+
+                    <td>Accounts</td>
+
+                    <td>$2,700</td>
+
+                    <td>
+                        <span class="ds-status ds-active-status">
+                            Active
+                        </span>
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    
+                        <!-- QUICK OVERVIEW -->
+    
+
+    <div class="ds-panel">
+
+        <div class="ds-panel-header">
+
+            <h2>Quick Overview</h2>
+
+        </div>
+
+        <div class="ds-overview">
+
+            <div class="ds-overview-card">
+
+                <i class="fa-solid fa-wallet"></i>
+
+                <h3>Paid Salary</h3>
+
+                <h2>$18,450</h2>
+
+            </div>
+
+            <div class="ds-overview-card">
+
+                <i class="fa-solid fa-clock"></i>
+
+                <h3>Pending Salary</h3>
+
+                <h2>$6,550</h2>
+
+            </div>
+
+            <div class="ds-overview-card">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                <h3>New Employees</h3>
+
+                <h2>05</h2>
+
+            </div>
+
+            <div class="ds-overview-card">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <h3>Attendance</h3>
+
+                <h2>92%</h2>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+                    <!-- BOTTOM SECTION -->
+
+
+<section class="ds-bottom">
+
+    
+                        <!-- MONTHLY SALARY -->
+    
+
+    <div class="ds-panel">
+
+        <div class="ds-panel-header">
+
+            <h2>Monthly Salary Analytics</h2>
+
+        </div>
+
+        <div class="ds-chart">
+
+            <div class="ds-chart-bar" style="height:65%;">
+                <span>Jan</span>
+            </div>
+
+            <div class="ds-chart-bar" style="height:80%;">
+                <span>Feb</span>
+            </div>
+
+            <div class="ds-chart-bar" style="height:72%;">
+                <span>Mar</span>
+            </div>
+
+            <div class="ds-chart-bar" style="height:95%;">
+                <span>Apr</span>
+            </div>
+
+            <div class="ds-chart-bar" style="height:78%;">
+                <span>May</span>
+            </div>
+
+            <div class="ds-chart-bar" style="height:88%;">
+                <span>Jun</span>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ==========================================================
+                        NOTIFICATIONS
+    ========================================================== -->
+
+    <div class="ds-panel">
+
+        <div class="ds-panel-header">
+
+            <h2>Latest Notifications</h2>
+
+        </div>
+
+        <div class="ds-notification-list">
+
+            <div class="ds-notification-item">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+                <p>Salary processed successfully.</p>
+
+            </div>
+
+            <div class="ds-notification-item">
+
+                <i class="fa-solid fa-user-plus"></i>
+
+                <p>New employee has been added.</p>
+
+            </div>
+
+            <div class="ds-notification-item">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <p>Attendance updated for today.</p>
+
+            </div>
+
+            <div class="ds-notification-item">
+
+                <i class="fa-solid fa-money-check-dollar"></i>
+
+                <p>Monthly payroll is ready.</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ==========================================================
+                    FOOTER
+========================================================== -->
+
+<footer class="ds-footer">
+
+    <p>
+
+        © 2026 Bank Salary Management System |
+        All Rights Reserved.
+
+    </p>
+
+</footer>
+
+</section>
+
+</main>
+
+<!-- ==========================================================
+                    DASHBOARD JS
+========================================================== -->
+<script src="../Js/notification.js"></script>
+<script src="../Js/ds.js"></script>
+
+</body>
+
+</html>
